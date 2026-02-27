@@ -1,7 +1,8 @@
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import almofada1 from "@/assets/almofada1.png";
 import almofada2 from "@/assets/almofada2.png";
-import fibra1 from "@/assets/fibra1.jpg";
+import fibra500g from "@/assets/fibra-500g.png";
+import fibra1kg from "@/assets/fibra-1kg.png";
 import travesseiroMargarida from "@/assets/travesseiro-margarida.jpg";
 import travesseiroAgarradinho from "@/assets/travesseiro-agarradinho.jpg";
 import manta from "@/assets/manta.jpg";
@@ -82,7 +83,7 @@ const products: ProductProps[] = [
     benefits: ["Maciez", "Flexível", "Maleável", "Leveza", "Volume", "Higiênica"],
     sizes: "500g e 1kg",
     applications: "Bichos de pelúcia, patchwork, almofadas, enfeites, lembrancinhas, roupas de bebê, bonecas, tapeçaria, brinquedos, produtos para animais, decoração em geral",
-    images: [fibra1],
+    images: [fibra500g, fibra1kg],
     reverse: true,
   },
   {
