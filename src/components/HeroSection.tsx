@@ -43,11 +43,6 @@ const HeroSection = () => (
       </div>
     </div>
 
-    {/* Scroll indicator */}
-    <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-fade-in" style={{ animationDelay: "0.8s" }}>
-      <span className="text-[10px] font-body uppercase tracking-editorial text-foreground/30">Scroll</span>
-      <div className="w-px h-8 bg-foreground/20" />
-    </div>
   </section>
 );
 
