@@ -35,7 +35,7 @@ const ProductBlock = ({
   return (
     <section
       ref={ref}
-      className={`${bgDark ? "bg-warm-charcoal" : "bg-card"}`}
+      className={`${bgDark ? "bg-foreground" : "bg-card"}`}
     >
       <div
         className={`mx-auto max-w-[1400px] grid md:grid-cols-2 min-h-[600px] ${
@@ -46,7 +46,7 @@ const ProductBlock = ({
         <div
           className={`relative flex items-center justify-center p-8 md:p-16 ${
             reverse ? "md:order-2" : ""
-          } ${bgDark ? "bg-warm-dark" : "bg-secondary"}`}
+          } ${bgDark ? "bg-foreground/80" : "bg-secondary"}`}
         >
           <div className={`grid gap-6 ${images.length > 1 ? "grid-cols-2" : ""} w-full max-w-lg ${
             isVisible ? (reverse ? "animate-slide-right" : "animate-slide-left") : "opacity-0"
@@ -72,18 +72,18 @@ const ProductBlock = ({
         >
           {subtitle && (
             <p className={`text-[11px] font-body font-medium uppercase tracking-editorial mb-4 ${
-              bgDark ? "text-primary-foreground/50" : "text-muted-foreground"
+              bgDark ? "text-background/50" : "text-muted-foreground"
             }`}>
               {subtitle}
             </p>
           )}
           <h3 className={`text-3xl md:text-4xl font-display font-light mb-6 ${
-            bgDark ? "text-primary-foreground" : "text-foreground"
+            bgDark ? "text-background" : "text-foreground"
           }`}>
             {title}
           </h3>
           <p className={`leading-relaxed font-body text-[14px] mb-8 ${
-            bgDark ? "text-primary-foreground/70" : "text-muted-foreground"
+            bgDark ? "text-background/70" : "text-muted-foreground"
           }`}>
             {description}
           </p>
@@ -95,7 +95,7 @@ const ProductBlock = ({
                 key={b}
                 className={`px-4 py-1.5 text-[11px] font-body font-medium uppercase tracking-wide-custom border ${
                   bgDark
-                    ? "border-primary-foreground/20 text-primary-foreground/80"
+                    ? "border-background/20 text-background/80"
                     : "border-foreground/15 text-foreground/70"
                 }`}
               >
@@ -106,14 +106,14 @@ const ProductBlock = ({
 
           {/* Details */}
           <div className={`space-y-3 text-[13px] font-body border-t pt-6 ${
-            bgDark ? "border-primary-foreground/10" : "border-border"
+            bgDark ? "border-background/10" : "border-border"
           }`}>
             {details.map((d) => (
               <div key={d.label} className="flex gap-2">
                 <span className={`font-semibold uppercase tracking-wide-custom ${
-                  bgDark ? "text-primary-foreground/60" : "text-foreground"
+                  bgDark ? "text-background/60" : "text-foreground"
                 }`}>{d.label}:</span>
-                <span className={bgDark ? "text-primary-foreground/50" : "text-muted-foreground"}>
+                <span className={bgDark ? "text-background/50" : "text-muted-foreground"}>
                   {d.value}
                 </span>
               </div>
