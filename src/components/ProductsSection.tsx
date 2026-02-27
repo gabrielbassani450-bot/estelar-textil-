@@ -1,6 +1,6 @@
 import { useScrollReveal } from "@/hooks/useScrollReveal";
-import almofada1 from "@/assets/almofada1.jpg";
-import almofada2 from "@/assets/almofada2.jpg";
+import almofada1 from "@/assets/almofada1.png";
+import almofada2 from "@/assets/almofada2.png";
 import fibra1 from "@/assets/fibra1.jpg";
 import travesseiroMargarida from "@/assets/travesseiro-margarida.jpg";
 import travesseiroAgarradinho from "@/assets/travesseiro-agarradinho.jpg";
