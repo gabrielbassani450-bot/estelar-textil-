@@ -1,51 +1,64 @@
-import heroBed from "@/assets/hero-bed.jpg";
+import heroFabric from "@/assets/hero-fabric.png";
 
 const HeroSection = () => (
-  <section className="relative min-h-screen flex items-center overflow-hidden pt-16">
-    {/* Organic shapes */}
-    <div className="absolute top-20 left-0 w-64 h-64 rounded-full bg-accent/40 blur-3xl -translate-x-1/2" />
-    <div className="absolute bottom-20 right-0 w-80 h-80 rounded-full bg-secondary/50 blur-3xl translate-x-1/3" />
-    <div className="absolute top-1/3 right-1/4 w-40 h-40 rounded-full bg-warm-blush/30 blur-2xl" />
+  <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-warm-cream">
+    {/* Background image */}
+    <div className="absolute inset-0">
+      <img
+        src={heroFabric}
+        alt="Tecido flutuante"
+        className="w-full h-full object-cover opacity-60"
+        loading="eager"
+      />
+      <div className="absolute inset-0 bg-gradient-to-b from-warm-cream/40 via-transparent to-warm-cream/80" />
+    </div>
 
-    <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center relative z-10">
-      <div className="space-y-8 opacity-0 animate-fade-in">
-        <p className="text-sm uppercase tracking-[0.25em] text-muted-foreground font-body">
-          Decorando seu lar
-        </p>
-        <h1 className="text-4xl md:text-5xl lg:text-6xl font-display leading-tight text-foreground text-balance">
-          Conforto e qualidade que transformam seu lar
-        </h1>
-        <p className="text-lg text-muted-foreground max-w-md leading-relaxed font-body">
-          Referência em fibra de poliéster siliconada. Travesseiros, almofadas, mantas e fibra com alta performance e durabilidade.
-        </p>
-        <div className="flex flex-wrap gap-4">
-          <a
-            href="#contato"
-            className="inline-flex items-center rounded-full bg-primary px-8 py-3.5 text-sm font-medium text-primary-foreground transition-all hover:opacity-90"
-          >
-            Solicitar Orçamento
-          </a>
-          <a
-            href="https://wa.link/ghngbe"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full border border-border bg-card px-8 py-3.5 text-sm font-medium text-foreground transition-all hover:bg-muted"
-          >
-            Falar no WhatsApp
-          </a>
-        </div>
+    {/* Content */}
+    <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
+      <p
+        className="text-[11px] font-body font-medium uppercase tracking-editorial text-foreground/50 mb-8 opacity-0 animate-fade-in"
+        style={{ animationDelay: "0.2s" }}
+      >
+        Decorando seu lar
+      </p>
+      <h1
+        className="text-5xl md:text-6xl lg:text-8xl font-display font-light text-foreground leading-[1.1] mb-8 opacity-0 animate-fade-up"
+        style={{ animationDelay: "0.4s" }}
+      >
+        Conforto e qualidade<br />
+        <span className="italic">em cada fibra</span>
+      </h1>
+      <p
+        className="text-[15px] font-body text-muted-foreground max-w-xl mx-auto leading-relaxed mb-12 opacity-0 animate-fade-up"
+        style={{ animationDelay: "0.6s" }}
+      >
+        Referência em fibra de poliéster siliconada. Travesseiros, almofadas, mantas e fibra com alta performance e durabilidade.
+      </p>
+      <div
+        className="flex flex-wrap justify-center gap-4 opacity-0 animate-fade-up"
+        style={{ animationDelay: "0.8s" }}
+      >
+        <a
+          href="#contato"
+          className="inline-flex items-center bg-foreground px-10 py-4 text-[11px] font-body font-medium uppercase tracking-editorial text-background hover:bg-foreground/85 transition-all duration-300"
+        >
+          Solicitar Orçamento
+        </a>
+        <a
+          href="https://wa.link/ghngbe"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center border border-foreground/20 px-10 py-4 text-[11px] font-body font-medium uppercase tracking-editorial text-foreground hover:bg-foreground hover:text-background transition-all duration-300"
+        >
+          Falar no WhatsApp
+        </a>
       </div>
-      <div className="relative opacity-0 animate-fade-in" style={{ animationDelay: "0.2s" }}>
-        <div className="relative rounded-3xl overflow-hidden shadow-2xl">
-          <img
-            src={heroBed}
-            alt="Ambiente aconchegante com produtos Estelar Têxtil"
-            className="w-full h-[400px] md:h-[520px] object-cover"
-            loading="eager"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-foreground/10 to-transparent" />
-        </div>
-      </div>
+    </div>
+
+    {/* Scroll indicator */}
+    <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-0 animate-fade-in" style={{ animationDelay: "1.2s" }}>
+      <span className="text-[10px] font-body uppercase tracking-editorial text-foreground/30">Scroll</span>
+      <div className="w-px h-8 bg-foreground/20" />
     </div>
   </section>
 );

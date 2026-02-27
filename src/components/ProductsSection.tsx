@@ -9,130 +9,211 @@ import travesseiroAgarradinho from "@/assets/travesseiro-agarradinho.jpg";
 import manta from "@/assets/manta.jpg";
 import manta2 from "@/assets/manta2.jpg";
 
-interface ProductProps {
+interface ProductSectionProps {
   title: string;
   subtitle?: string;
   description: string;
   benefits: string[];
-  sizes: string;
-  applications: string;
+  details: { label: string; value: string }[];
   images: string[];
   reverse?: boolean;
+  bgDark?: boolean;
 }
 
-const ProductCard = ({ title, subtitle, description, benefits, sizes, applications, images, reverse }: ProductProps) => {
+const ProductBlock = ({
+  title,
+  subtitle,
+  description,
+  benefits,
+  details,
+  images,
+  reverse,
+  bgDark,
+}: ProductSectionProps) => {
   const { ref, isVisible } = useScrollReveal();
 
   return (
-    <div
+    <section
       ref={ref}
-      className={`grid md:grid-cols-2 gap-8 md:gap-16 items-center py-16 md:py-20 ${isVisible ? `opacity-100 ${reverse ? "animate-fade-in-right" : "animate-fade-in-left"}` : "opacity-0"}`}
+      className={`${bgDark ? "bg-warm-charcoal" : "bg-card"}`}
     >
-      <div className={`space-y-6 ${reverse ? "md:order-2" : ""}`}>
-        {subtitle && (
-          <p className="text-sm uppercase tracking-[0.2em] text-muted-foreground font-body">{subtitle}</p>
-        )}
-        <h3 className="text-2xl md:text-3xl font-display text-foreground">{title}</h3>
-        <p className="text-muted-foreground leading-relaxed font-body">{description}</p>
-
-        <div className="flex flex-wrap gap-2">
-          {benefits.map((b) => (
-            <span
-              key={b}
-              className="rounded-full bg-secondary px-4 py-1.5 text-xs font-medium text-secondary-foreground font-body"
-            >
-              {b}
-            </span>
-          ))}
-        </div>
-
-        <div className="space-y-2 text-sm text-muted-foreground font-body">
-          <p><span className="font-medium text-foreground">Tamanhos:</span> {sizes}</p>
-          <p><span className="font-medium text-foreground">Aplicações:</span> {applications}</p>
-        </div>
-      </div>
-
-      <div className={`grid gap-4 ${images.length > 1 ? "grid-cols-2" : ""} ${reverse ? "md:order-1" : ""}`}>
-        {images.map((img, i) => (
-          <div key={i} className="rounded-2xl overflow-hidden shadow-md bg-card p-4 flex items-center justify-center">
-            <img
-              src={img}
-              alt={title}
-              className="w-full h-auto max-h-80 object-contain transition-transform duration-500 hover:scale-105"
-              loading="lazy"
-            />
+      <div
+        className={`mx-auto max-w-[1400px] grid md:grid-cols-2 min-h-[600px] ${
+          isVisible ? "opacity-100" : "opacity-0"
+        } transition-opacity duration-700`}
+      >
+        {/* Image Side */}
+        <div
+          className={`relative flex items-center justify-center p-8 md:p-16 ${
+            reverse ? "md:order-2" : ""
+          } ${bgDark ? "bg-warm-dark" : "bg-secondary"}`}
+        >
+          <div className={`grid gap-6 ${images.length > 1 ? "grid-cols-2" : ""} w-full max-w-lg ${
+            isVisible ? (reverse ? "animate-slide-right" : "animate-slide-left") : "opacity-0"
+          }`}>
+            {images.map((img, i) => (
+              <div key={i} className="flex items-center justify-center">
+                <img
+                  src={img}
+                  alt={title}
+                  className="w-full h-auto max-h-[350px] object-contain transition-transform duration-700 hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+            ))}
           </div>
-        ))}
+        </div>
+
+        {/* Text Side */}
+        <div
+          className={`flex flex-col justify-center px-8 md:px-16 py-16 ${
+            reverse ? "md:order-1" : ""
+          } ${isVisible ? "animate-fade-up" : "opacity-0"}`}
+        >
+          {subtitle && (
+            <p className={`text-[11px] font-body font-medium uppercase tracking-editorial mb-4 ${
+              bgDark ? "text-primary-foreground/50" : "text-muted-foreground"
+            }`}>
+              {subtitle}
+            </p>
+          )}
+          <h3 className={`text-3xl md:text-4xl font-display font-light mb-6 ${
+            bgDark ? "text-primary-foreground" : "text-foreground"
+          }`}>
+            {title}
+          </h3>
+          <p className={`leading-relaxed font-body text-[14px] mb-8 ${
+            bgDark ? "text-primary-foreground/70" : "text-muted-foreground"
+          }`}>
+            {description}
+          </p>
+
+          {/* Benefits */}
+          <div className="flex flex-wrap gap-2 mb-8">
+            {benefits.map((b) => (
+              <span
+                key={b}
+                className={`px-4 py-1.5 text-[11px] font-body font-medium uppercase tracking-wide-custom border ${
+                  bgDark
+                    ? "border-primary-foreground/20 text-primary-foreground/80"
+                    : "border-foreground/15 text-foreground/70"
+                }`}
+              >
+                {b}
+              </span>
+            ))}
+          </div>
+
+          {/* Details */}
+          <div className={`space-y-3 text-[13px] font-body border-t pt-6 ${
+            bgDark ? "border-primary-foreground/10" : "border-border"
+          }`}>
+            {details.map((d) => (
+              <div key={d.label} className="flex gap-2">
+                <span className={`font-semibold uppercase tracking-wide-custom ${
+                  bgDark ? "text-primary-foreground/60" : "text-foreground"
+                }`}>{d.label}:</span>
+                <span className={bgDark ? "text-primary-foreground/50" : "text-muted-foreground"}>
+                  {d.value}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
   );
 };
 
-const products: ProductProps[] = [
+const products: ProductSectionProps[] = [
   {
     title: "Enchimento para Almofadas",
-    description: "Enchimento em fibra de poliéster siliconada, revestida em tecido TNT. Fácil de limpar e com excelente estrutura para almofadas confortáveis.",
+    subtitle: "Produtos",
+    description:
+      "Enchimento em fibra de poliéster siliconada, revestida em tecido TNT. Fácil de limpar e com excelente estrutura para almofadas confortáveis.",
     benefits: ["Antialérgica", "Maciez", "Estrutura Confortável", "Fácil de Limpar", "Leve"],
-    sizes: "45x45cm, 50x50cm e sob medida para indústria",
-    applications: "Apoio corporal, sofás, camas, poltronas e áreas externas",
+    details: [
+      { label: "Tamanhos", value: "45x45cm, 50x50cm e sob medida para indústria" },
+      { label: "Aplicações", value: "Apoio corporal, sofás, camas, poltronas e áreas externas" },
+    ],
     images: [almofada1, almofada2],
   },
   {
     title: "Fibra Siliconada",
     subtitle: "Ideal para artesanato",
-    description: "Fibra de poliéster siliconada em embalagem plástica. Perfeita para projetos criativos e artesanais.",
+    description:
+      "Fibra de poliéster siliconada em embalagem plástica. Perfeita para projetos criativos e artesanais.",
     benefits: ["Maciez", "Flexível", "Maleável", "Leveza", "Volume", "Higiênica"],
-    sizes: "500g e 1kg",
-    applications: "Bichos de pelúcia, patchwork, almofadas, enfeites, lembrancinhas, roupas de bebê, bonecas, tapeçaria, brinquedos, produtos para animais, decoração em geral",
+    details: [
+      { label: "Tamanhos", value: "500g e 1kg" },
+      {
+        label: "Aplicações",
+        value:
+          "Bichos de pelúcia, patchwork, almofadas, enfeites, lembrancinhas, roupas de bebê, bonecas, tapeçaria, brinquedos, produtos para animais, decoração em geral",
+      },
+    ],
     images: [fibra500g, fibra1kg],
     reverse: true,
+    bgDark: true,
   },
   {
     title: "Travesseiro Margarida",
-    description: "Enchimento em fibra de poliéster siliconada e revestido em tecido poliéster. Com fibra 100% poliéster siliconizada. Ideal para apoiar a cabeça e pescoço, proporcionando uma posição neutra para cervical, melhorando o descanso, noites confortáveis e agradáveis.",
+    subtitle: "Linha de travesseiros",
+    description:
+      "Enchimento em fibra de poliéster siliconada e revestido em tecido poliéster. Com fibra 100% poliéster siliconizada. Ideal para apoiar a cabeça e pescoço, proporcionando uma posição neutra para cervical, melhorando o descanso, noites confortáveis e agradáveis.",
     benefits: ["Anti-alérgico", "Macio", "Lavável", "Leve"],
-    sizes: "50x70cm",
-    applications: "Apoio para cabeça e pescoço, posição neutra cervical, noites confortáveis",
+    details: [
+      { label: "Tamanho", value: "50x70cm" },
+      {
+        label: "Indicação",
+        value: "Apoio para cabeça e pescoço, posição neutra cervical, noites confortáveis",
+      },
+    ],
     images: [margaridaEmbalagem, margaridaTravesseiro],
   },
   {
     title: "Travesseiro Agarradinho",
-    description: "Enchimento em fibra de poliéster siliconada e revestido em tecido poliéster. Ideal para dormir abraçado, garantindo suporte corporal da cabeça aos pés, proporcionando sensação de aconchego, segurança e tranquilidade. O relaxamento corporal produz sensação de conforto auxiliando na redução do estresse e na qualidade do sono.",
+    subtitle: "Linha de travesseiros",
+    description:
+      "Enchimento em fibra de poliéster siliconada e revestido em tecido poliéster. Ideal para dormir abraçado, garantindo suporte corporal da cabeça aos pés, proporcionando sensação de aconchego, segurança e tranquilidade. O relaxamento corporal produz sensação de conforto auxiliando na redução do estresse e na qualidade do sono.",
     benefits: ["Anti-alérgico", "Maciez", "Confortável", "Lavável", "Aconchegante"],
-    sizes: "0,40 x 1,40m",
-    applications: "Dormir abraçado, suporte corporal completo, redução do estresse, qualidade do sono",
+    details: [
+      { label: "Tamanho", value: "0,40 x 1,40m" },
+      {
+        label: "Finalidade",
+        value: "Dormir abraçado, suporte corporal completo, redução do estresse, qualidade do sono",
+      },
+    ],
     images: [travesseiroAgarradinho],
     reverse: true,
+    bgDark: true,
   },
   {
     title: "Manta Poliéster Thermobonding",
-    description: "A nossa Manta de Poliéster Thermobonding representa o ápice da inovação em não-tecidos. Desenvolvida através de um processo de fusão térmica de fibras, ela dispensa o uso de resinas, produtos químicos ou água, resultando em um material hipoalergênico e de alta performance. Melhora o acabamento e o caimento do tecido externo. Fácil de cortar, colar e costurar. Material limpo, não retém umidade nem odores. Excelente rendimento para uso profissional. Possibilidade de embalagem a vácuo.",
+    subtitle: "Inovação têxtil",
+    description:
+      "A nossa Manta de Poliéster Thermobonding representa o ápice da inovação em não-tecidos. Desenvolvida através de um processo de fusão térmica de fibras, ela dispensa o uso de resinas, produtos químicos ou água, resultando em um material hipoalergênico e de alta performance. Melhora o acabamento e o caimento do tecido externo. Fácil de cortar, colar e costurar. Material limpo, não retém umidade nem odores. Excelente rendimento para uso profissional.",
     benefits: ["Maciez", "Confortável", "Leve", "Flexível", "Conforto Térmico"],
-    sizes: "Gramaturas de 80g/m² a 350g/m² | Largura até 3,20m | Tipos: Normal, R1 e R2",
-    applications: "Patchwork, bonecas, bolsas, organizadores, jaquetas, coletes, edredons, artigos cama/mesa/banho, matelassê, pillow tops, estofados",
+    details: [
+      { label: "Gramaturas", value: "De 80g/m² a 350g/m² (personalizável)" },
+      { label: "Largura", value: "Até 3,20 metros (personalizável)" },
+      { label: "Tipos", value: "Normal, R1 e R2" },
+      {
+        label: "Aplicações",
+        value:
+          "Patchwork, bonecas, bolsas, organizadores, jaquetas, coletes, edredons, artigos cama/mesa/banho, matelassê, pillow tops, estofados",
+      },
+    ],
     images: [manta, manta2],
   },
 ];
 
 const ProductsSection = () => (
-  <section id="produtos" className="py-16 md:py-24 bg-card">
-    <div className="container mx-auto px-4">
-      <div className="text-center mb-8">
-        <p className="text-sm uppercase tracking-[0.25em] text-muted-foreground font-body mb-3">
-          Nossos Produtos
-        </p>
-        <h2 className="text-3xl md:text-4xl font-display text-foreground">
-          Qualidade em cada fibra
-        </h2>
-      </div>
-
-      <div className="divide-y divide-border">
-        {products.map((product, i) => (
-          <ProductCard key={i} {...product} />
-        ))}
-      </div>
-    </div>
-  </section>
+  <div id="produtos">
+    {products.map((product, i) => (
+      <ProductBlock key={i} {...product} />
+    ))}
+  </div>
 );
 
 export default ProductsSection;
