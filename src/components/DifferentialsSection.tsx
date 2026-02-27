@@ -13,28 +13,33 @@ const DifferentialsSection = () => {
   const { ref, isVisible } = useScrollReveal();
 
   return (
-    <section id="diferenciais" className="py-24 md:py-32">
-      <div ref={ref} className={`container mx-auto px-4 ${isVisible ? "animate-fade-in" : "opacity-0"}`}>
-        <div className="text-center mb-16">
-          <p className="text-sm uppercase tracking-[0.25em] text-muted-foreground font-body mb-3">
+    <section id="diferenciais" className="py-24 md:py-36 bg-warm-charcoal">
+      <div
+        ref={ref}
+        className={`mx-auto max-w-[1400px] px-6 md:px-12 ${
+          isVisible ? "animate-fade-up" : "opacity-0"
+        }`}
+      >
+        <div className="text-center mb-20">
+          <p className="text-[11px] font-body font-medium uppercase tracking-editorial text-primary-foreground/40 mb-4">
             Por que escolher a Estelar
           </p>
-          <h2 className="text-3xl md:text-4xl font-display text-foreground">
+          <h2 className="text-4xl md:text-5xl font-display font-light text-primary-foreground">
             Nossos Diferenciais
           </h2>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-primary-foreground/10">
           {differentials.map(({ icon: Icon, title, desc }, i) => (
             <div
               key={i}
-              className="rounded-2xl bg-card border border-border p-8 text-center space-y-4 transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
+              className="bg-warm-charcoal p-8 md:p-10 text-center space-y-5 transition-all duration-500 hover:bg-warm-dark group"
             >
-              <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-secondary">
-                <Icon className="h-6 w-6 text-primary" />
+              <div className="mx-auto flex h-14 w-14 items-center justify-center">
+                <Icon className="h-7 w-7 text-primary-foreground/40 group-hover:text-primary-foreground/70 transition-colors duration-300" strokeWidth={1.2} />
               </div>
-              <h3 className="font-display text-lg text-foreground">{title}</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed font-body">{desc}</p>
+              <h3 className="font-display text-xl text-primary-foreground font-light">{title}</h3>
+              <p className="text-[13px] text-primary-foreground/50 leading-relaxed font-body">{desc}</p>
             </div>
           ))}
         </div>
