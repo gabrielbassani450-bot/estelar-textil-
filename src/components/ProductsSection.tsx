@@ -3,7 +3,8 @@ import almofada1 from "@/assets/almofada1.png";
 import almofada2 from "@/assets/almofada2.png";
 import fibra500g from "@/assets/fibra-500g.png";
 import fibra1kg from "@/assets/fibra-1kg.png";
-import travesseiroMargarida from "@/assets/travesseiro-margarida.jpg";
+import margaridaEmbalagem from "@/assets/margarida-embalagem.png";
+import margaridaTravesseiro from "@/assets/margarida-travesseiro.png";
 import travesseiroAgarradinho from "@/assets/travesseiro-agarradinho.jpg";
 import manta from "@/assets/manta.jpg";
 import manta2 from "@/assets/manta2.jpg";
@@ -92,7 +93,7 @@ const products: ProductProps[] = [
     benefits: ["Anti-alérgico", "Macio", "Lavável", "Leve"],
     sizes: "50x70cm",
     applications: "Apoio para cabeça e pescoço, posição neutra cervical, noites confortáveis",
-    images: [travesseiroMargarida],
+    images: [margaridaEmbalagem, margaridaTravesseiro],
   },
   {
     title: "Travesseiro Agarradinho",
