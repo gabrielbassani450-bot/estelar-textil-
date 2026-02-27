@@ -54,11 +54,11 @@ const ProductCard = ({ title, subtitle, description, benefits, sizes, applicatio
 
       <div className={`grid gap-4 ${images.length > 1 ? "grid-cols-2" : ""} ${reverse ? "md:order-1" : ""}`}>
         {images.map((img, i) => (
-          <div key={i} className="rounded-2xl overflow-hidden shadow-md bg-card">
+          <div key={i} className="rounded-2xl overflow-hidden shadow-md bg-card p-4 flex items-center justify-center">
             <img
               src={img}
               alt={title}
-              className="w-full h-56 md:h-72 object-cover transition-transform duration-500 hover:scale-105"
+              className="w-full h-auto max-h-80 object-contain transition-transform duration-500 hover:scale-105"
               loading="lazy"
             />
           </div>
