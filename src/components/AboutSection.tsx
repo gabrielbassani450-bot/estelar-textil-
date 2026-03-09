@@ -5,7 +5,7 @@ const AboutSection = () => {
   const { ref: rightRef, isVisible: rightVisible } = useScrollReveal({ delay: 150 });
 
   return (
-    <section id="sobre" className="relative py-20 sm:py-28 md:py-36 bg-background bg-texture-light bg-lines section-divider overflow-hidden">
+    <section id="sobre" className="relative py-20 sm:py-28 md:py-36 bg-background bg-texture-light bg-lines bg-diamond-light section-divider overflow-hidden">
       {/* Decorative organic shapes */}
       <div className="organic-shape bg-foreground w-[300px] h-[300px] -top-20 -right-20 animate-[floatSlow_25s_ease-in-out_infinite]" style={{ position: 'absolute' }} />
       <div className="organic-shape bg-foreground w-[200px] h-[200px] bottom-10 -left-10" style={{ position: 'absolute' }} />
