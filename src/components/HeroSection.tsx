@@ -7,11 +7,9 @@ const HeroSection = () => (
       <img
         src={heroFabric}
         alt="Tecido flutuante"
-        className="w-full h-full object-cover opacity-60 animate-[slowDrift_20s_ease-in-out_infinite]"
+        className="w-full h-full object-cover opacity-60"
         loading="eager"
-        style={{
-          animation: "slowDrift 20s ease-in-out infinite",
-        }}
+        style={{ animation: "slowDrift 12s ease-in-out infinite" }}
       />
       <div className="absolute inset-0 bg-gradient-to-b from-warm-cream/40 via-transparent to-warm-cream/80" />
     </div>
