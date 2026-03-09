@@ -120,3 +120,18 @@
 .btn-glow:hover::after {
   transform: translateX(100%);
 }
+
+@keyframes slowDrift {
+  0%, 100% {
+    transform: scale(1.05) translate(0, 0);
+  }
+  25% {
+    transform: scale(1.08) translate(-1%, 0.5%);
+  }
+  50% {
+    transform: scale(1.06) translate(0.5%, -0.5%);
+  }
+  75% {
+    transform: scale(1.09) translate(0.5%, 0.5%);
+  }
+}
