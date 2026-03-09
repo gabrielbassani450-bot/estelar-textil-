@@ -16,9 +16,14 @@ const HeroSection = () => (
       <div className="absolute inset-0 bg-gradient-to-b from-warm-cream/40 via-transparent to-warm-cream/80" />
     </div>
 
-    {/* Subtle geometric accent */}
+    {/* Subtle geometric accents */}
     <div className="absolute top-1/4 right-[10%] w-px h-24 bg-gradient-to-b from-transparent via-foreground/[0.06] to-transparent hidden md:block" />
     <div className="absolute bottom-1/3 left-[8%] w-16 h-px bg-gradient-to-r from-transparent via-foreground/[0.06] to-transparent hidden md:block" />
+    <div className="absolute top-[15%] left-[12%] w-px h-16 bg-gradient-to-b from-transparent via-foreground/[0.04] to-transparent hidden lg:block" />
+    <div className="absolute bottom-[20%] right-[15%] w-12 h-px bg-gradient-to-r from-transparent via-foreground/[0.05] to-transparent hidden lg:block" />
+    {/* Floating gradient orbs */}
+    <div className="gradient-orb w-[600px] h-[600px] -top-40 -left-40 animate-[pulseSubtle_15s_ease-in-out_infinite]" />
+    <div className="gradient-orb w-[400px] h-[400px] bottom-20 right-0 animate-[driftRight_20s_ease-in-out_infinite]" />
 
     {/* Content */}
     <div className="relative z-10 text-center px-5 sm:px-8 max-w-4xl mx-auto">
