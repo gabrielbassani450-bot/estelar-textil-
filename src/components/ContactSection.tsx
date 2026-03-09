@@ -68,12 +68,12 @@ const ContactSection = () => {
               <div className="text-[13px] sm:text-[14px]">
                 <p className="font-medium text-foreground mb-1 uppercase tracking-wide-custom text-[11px]">Instagram</p>
                 <a
-                  href="https://instagram.com/estelartex"
+                  href="https://www.instagram.com/estelartextil/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-foreground transition-colors"
                 >
-                  @estelartex
+                  @estelartextil
                 </a>
               </div>
             </div>
