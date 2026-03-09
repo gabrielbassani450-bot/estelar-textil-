@@ -60,7 +60,6 @@ const DifferentialsSection = () => {
           ))}
         </div>
       </div>
-      </div>
     </section>
   );
 };
