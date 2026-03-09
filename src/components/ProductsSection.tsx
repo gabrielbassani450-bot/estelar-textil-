@@ -5,7 +5,7 @@ import fibra500g from "@/assets/fibra-500g.png";
 import fibra1kg from "@/assets/fibra-1kg.png";
 import margaridaEmbalagem from "@/assets/margarida-embalagem.png";
 import margaridaTravesseiro from "@/assets/margarida-travesseiro.png";
-import travesseiroAgarradinho from "@/assets/travesseiro-agarradinho.jpg";
+import travesseiroAgarradinho from "@/assets/travesseiro-agarradinho.png";
 import manta from "@/assets/manta.jpg";
 import manta2 from "@/assets/manta2.jpg";
 
