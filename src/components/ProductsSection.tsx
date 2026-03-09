@@ -34,7 +34,7 @@ const ProductBlock = ({
   const { ref: textRef, isVisible: textVisible } = useScrollReveal({ delay: 100 });
 
   return (
-    <section className={`relative overflow-hidden ${bgDark ? "bg-foreground bg-texture bg-diamond-dark" : "bg-card bg-lines bg-diamond-light"}`}>
+    <section className={`relative overflow-hidden ${bgDark ? "bg-foreground bg-texture bg-diamond-dark" : "bg-card bg-lines"}`}>
       <div
         className="mx-auto max-w-[1400px] grid md:grid-cols-2 min-h-[500px] lg:min-h-[600px]"
       >
