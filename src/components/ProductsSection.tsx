@@ -30,33 +30,30 @@ const ProductBlock = ({
   reverse,
   bgDark,
 }: ProductSectionProps) => {
-  const { ref, isVisible } = useScrollReveal();
+  const { ref: imgRef, isVisible: imgVisible } = useScrollReveal();
+  const { ref: textRef, isVisible: textVisible } = useScrollReveal({ delay: 100 });
 
   return (
-    <section
-      ref={ref}
-      className={`${bgDark ? "bg-foreground" : "bg-card"}`}
-    >
+    <section className={`${bgDark ? "bg-foreground bg-texture" : "bg-card"}`}>
       <div
-        className={`mx-auto max-w-[1400px] grid md:grid-cols-2 min-h-[600px] ${
-          isVisible ? "opacity-100" : "opacity-0"
-        } transition-opacity duration-700`}
+        className="mx-auto max-w-[1400px] grid md:grid-cols-2 min-h-[500px] lg:min-h-[600px]"
       >
         {/* Image Side */}
         <div
-          className={`relative flex items-center justify-center p-8 md:p-16 ${
+          ref={imgRef}
+          className={`relative flex items-center justify-center p-6 sm:p-10 md:p-16 ${
             reverse ? "md:order-2" : ""
-          } ${bgDark ? "bg-foreground/80" : "bg-secondary"}`}
+          } ${bgDark ? "bg-foreground/80" : "bg-secondary"} transition-all duration-700 ${
+            imgVisible ? (reverse ? "animate-slide-right" : "animate-slide-left") : "opacity-0"
+          }`}
         >
-          <div className={`grid gap-6 ${images.length > 1 ? "grid-cols-2" : ""} w-full max-w-lg ${
-            isVisible ? (reverse ? "animate-slide-right" : "animate-slide-left") : "opacity-0"
-          }`}>
+          <div className={`grid gap-4 sm:gap-6 ${images.length > 1 ? "grid-cols-2" : ""} w-full max-w-lg`}>
             {images.map((img, i) => (
-              <div key={i} className="flex items-center justify-center">
+              <div key={i} className="flex items-center justify-center group">
                 <img
                   src={img}
                   alt={title}
-                  className="w-full h-auto max-h-[350px] object-contain transition-transform duration-700 hover:scale-105"
+                  className="w-full h-auto max-h-[280px] sm:max-h-[350px] object-contain transition-transform duration-500 group-hover:scale-[1.04]"
                   loading="lazy"
                 />
               </div>
@@ -66,37 +63,38 @@ const ProductBlock = ({
 
         {/* Text Side */}
         <div
-          className={`flex flex-col justify-center px-8 md:px-16 py-16 ${
+          ref={textRef}
+          className={`relative z-10 flex flex-col justify-center px-5 sm:px-8 md:px-16 py-12 sm:py-16 ${
             reverse ? "md:order-1" : ""
-          } ${isVisible ? "animate-fade-up" : "opacity-0"}`}
+          } transition-all duration-700 ${textVisible ? "animate-fade-up" : "opacity-0"}`}
         >
           {subtitle && (
-            <p className={`text-[11px] font-body font-medium uppercase tracking-editorial mb-4 ${
+            <p className={`text-[11px] font-body font-medium uppercase tracking-editorial mb-3 sm:mb-4 ${
               bgDark ? "text-background/50" : "text-muted-foreground"
             }`}>
               {subtitle}
             </p>
           )}
-          <h3 className={`text-3xl md:text-4xl font-display font-light mb-6 ${
+          <h3 className={`text-2xl sm:text-3xl md:text-4xl font-display font-light mb-5 sm:mb-6 ${
             bgDark ? "text-background" : "text-foreground"
           }`}>
             {title}
           </h3>
-          <p className={`leading-relaxed font-body text-[14px] mb-8 ${
+          <p className={`leading-relaxed font-body text-[13px] sm:text-[14px] mb-6 sm:mb-8 ${
             bgDark ? "text-background/70" : "text-muted-foreground"
           }`}>
             {description}
           </p>
 
           {/* Benefits */}
-          <div className="flex flex-wrap gap-2 mb-8">
+          <div className="flex flex-wrap gap-2 mb-6 sm:mb-8">
             {benefits.map((b) => (
               <span
                 key={b}
-                className={`px-4 py-1.5 text-[11px] font-body font-medium uppercase tracking-wide-custom border ${
+                className={`px-3 sm:px-4 py-1.5 text-[10px] sm:text-[11px] font-body font-medium uppercase tracking-wide-custom border transition-colors duration-300 ${
                   bgDark
-                    ? "border-background/20 text-background/80"
-                    : "border-foreground/15 text-foreground/70"
+                    ? "border-background/20 text-background/80 hover:border-background/40"
+                    : "border-foreground/15 text-foreground/70 hover:border-foreground/30"
                 }`}
               >
                 {b}
@@ -105,12 +103,12 @@ const ProductBlock = ({
           </div>
 
           {/* Details */}
-          <div className={`space-y-3 text-[13px] font-body border-t pt-6 ${
+          <div className={`space-y-2.5 sm:space-y-3 text-[12px] sm:text-[13px] font-body border-t pt-5 sm:pt-6 ${
             bgDark ? "border-background/10" : "border-border"
           }`}>
             {details.map((d) => (
-              <div key={d.label} className="flex gap-2">
-                <span className={`font-semibold uppercase tracking-wide-custom ${
+              <div key={d.label} className="flex flex-col sm:flex-row sm:gap-2">
+                <span className={`font-semibold uppercase tracking-wide-custom shrink-0 ${
                   bgDark ? "text-background/60" : "text-foreground"
                 }`}>{d.label}:</span>
                 <span className={bgDark ? "text-background/50" : "text-muted-foreground"}>
