@@ -74,18 +74,23 @@ const Header = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`lg:hidden fixed inset-0 top-0 bg-background transition-all duration-300 ${
+        className={`lg:hidden fixed inset-0 top-0 bg-background/98 backdrop-blur-sm transition-all duration-500 ease-in-out ${
           mobileOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
         style={{ paddingTop: "80px" }}
       >
-        <nav className="flex flex-col px-6 py-8 gap-6">
-          {navLinks.map((link) => (
+        <nav className="flex flex-col px-6 py-8 gap-1">
+          {navLinks.map((link, i) => (
             <a
               key={link.label}
               href={link.href}
               onClick={() => setMobileOpen(false)}
-              className="text-lg font-display font-light text-foreground/80 hover:text-foreground transition-colors"
+              className="text-lg font-display font-light text-foreground/80 hover:text-foreground transition-all duration-300 py-3 border-b border-foreground/5"
+              style={{
+                transform: mobileOpen ? "translateX(0)" : "translateX(-30px)",
+                opacity: mobileOpen ? 1 : 0,
+                transition: `transform 0.4s cubic-bezier(0.16,1,0.3,1) ${i * 0.06}s, opacity 0.4s ease ${i * 0.06}s`,
+              }}
             >
               {link.label}
             </a>
@@ -94,7 +99,12 @@ const Header = () => {
             href="https://wa.link/ghngbe"
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-glow inline-flex items-center justify-center bg-foreground px-6 py-4 text-[11px] font-body font-medium uppercase tracking-editorial text-background hover:bg-foreground/85 transition-all duration-300 mt-4"
+            className="btn-glow inline-flex items-center justify-center bg-foreground px-6 py-4 text-[11px] font-body font-medium uppercase tracking-editorial text-background hover:bg-foreground/85 transition-all duration-300 mt-6"
+            style={{
+              transform: mobileOpen ? "translateY(0)" : "translateY(15px)",
+              opacity: mobileOpen ? 1 : 0,
+              transition: `transform 0.5s cubic-bezier(0.16,1,0.3,1) ${navLinks.length * 0.06 + 0.1}s, opacity 0.5s ease ${navLinks.length * 0.06 + 0.1}s`,
+            }}
           >
             Solicitar Orçamento
           </a>
