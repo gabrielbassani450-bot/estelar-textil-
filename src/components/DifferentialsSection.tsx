@@ -32,13 +32,7 @@ const DifferentialsSection = () => {
   const { ref: headerRef, isVisible: headerVisible } = useScrollReveal();
 
   return (
-    <section id="diferenciais" className="relative py-20 sm:py-28 md:py-36 bg-foreground bg-texture overflow-hidden">
-      {/* Gradient orbs for depth */}
-      <div className="gradient-orb gradient-orb-light w-[500px] h-[500px] -top-32 -left-32 animate-[pulseSubtle_18s_ease-in-out_infinite]" />
-      <div className="gradient-orb gradient-orb-light w-[350px] h-[350px] bottom-0 right-[10%] animate-[driftRight_22s_ease-in-out_infinite]" />
-      {/* Thin decorative lines */}
-      <div className="absolute top-[20%] left-0 w-24 h-px bg-gradient-to-r from-transparent via-background/[0.06] to-transparent hidden md:block" />
-      <div className="absolute bottom-[25%] right-0 w-20 h-px bg-gradient-to-l from-transparent via-background/[0.05] to-transparent hidden md:block" />
+    <section id="diferenciais" className="relative py-20 sm:py-28 md:py-36 bg-foreground overflow-hidden">
       <div className="relative z-10 mx-auto max-w-[1400px] px-5 sm:px-8 md:px-12">
         <div
           ref={headerRef}
