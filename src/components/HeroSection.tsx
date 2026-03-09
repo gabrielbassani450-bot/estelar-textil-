@@ -16,9 +16,13 @@ const HeroSection = () => (
       <div className="absolute inset-0 bg-gradient-to-b from-warm-cream/40 via-transparent to-warm-cream/80" />
     </div>
 
+    {/* Subtle geometric accent */}
+    <div className="absolute top-1/4 right-[10%] w-px h-24 bg-gradient-to-b from-transparent via-foreground/[0.06] to-transparent hidden md:block" />
+    <div className="absolute bottom-1/3 left-[8%] w-16 h-px bg-gradient-to-r from-transparent via-foreground/[0.06] to-transparent hidden md:block" />
+
     {/* Content */}
     <div className="relative z-10 text-center px-5 sm:px-8 max-w-4xl mx-auto">
-      <p className="text-[10px] sm:text-[11px] font-body font-medium uppercase tracking-editorial text-foreground/50 mb-6 sm:mb-8 animate-fade-in">
+      <p className="text-[10px] sm:text-[11px] font-body font-medium uppercase tracking-editorial text-foreground/50 mb-6 sm:mb-8 animate-fade-in dot-accent">
         Decorando seu lar
       </p>
       <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-display font-light text-foreground leading-[1.08] mb-6 sm:mb-8 animate-fade-up text-balance">
