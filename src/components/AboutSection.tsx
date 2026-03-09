@@ -1,26 +1,28 @@
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const AboutSection = () => {
-  const { ref, isVisible } = useScrollReveal();
+  const { ref: leftRef, isVisible: leftVisible } = useScrollReveal();
+  const { ref: rightRef, isVisible: rightVisible } = useScrollReveal({ delay: 150 });
 
   return (
-    <section id="sobre" className="py-24 md:py-36 bg-background">
-      <div
-        ref={ref}
-        className={`mx-auto max-w-[1400px] px-6 md:px-12 grid md:grid-cols-2 gap-16 md:gap-24 items-start ${
-          isVisible ? "animate-fade-up" : "opacity-0"
-        }`}
-      >
-        <div>
-          <p className="text-[11px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-6">
+    <section id="sobre" className="py-20 sm:py-28 md:py-36 bg-background">
+      <div className="mx-auto max-w-[1400px] px-5 sm:px-8 md:px-12 grid md:grid-cols-2 gap-10 sm:gap-16 md:gap-24 items-start">
+        <div
+          ref={leftRef}
+          className={`transition-all duration-700 ${leftVisible ? "animate-fade-up" : "opacity-0 translate-y-6"}`}
+        >
+          <p className="text-[11px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 sm:mb-6">
             Quem Somos
           </p>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-display font-light text-foreground leading-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display font-light text-foreground leading-tight">
             Estelar Têxtil
           </h2>
         </div>
 
-        <div className="space-y-6 text-muted-foreground leading-relaxed font-body text-[15px]">
+        <div
+          ref={rightRef}
+          className={`space-y-5 sm:space-y-6 text-muted-foreground leading-relaxed font-body text-[14px] sm:text-[15px] transition-all duration-700 ${rightVisible ? "animate-fade-up" : "opacity-0 translate-y-6"}`}
+        >
           <p>
             Somos uma empresa apaixonada por fibras, dedicada na busca constante da satisfação de nossos clientes. Agregamos valor aos nossos produtos por meio da qualidade, versatilidade, volume e preço competitivo.
           </p>
@@ -30,7 +32,7 @@ const AboutSection = () => {
           <p>
             Contamos com uma equipe treinada e qualificada, com anos de experiência na indústria têxtil, garantindo sempre o melhor resultado.
           </p>
-          <p className="text-foreground font-medium italic font-display text-lg">
+          <p className="text-foreground font-medium italic font-display text-base sm:text-lg pt-2">
             "Convidamos você a conhecer nossos produtos e tornar-se um de nossos clientes de sucesso."
           </p>
         </div>

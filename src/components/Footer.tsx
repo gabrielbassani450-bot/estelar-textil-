@@ -1,27 +1,27 @@
-import logo from "@/assets/logo.png";
+import logo from "@/assets/estelar-logo.png";
 
 const Footer = () => (
-  <footer className="bg-foreground py-16">
-    <div className="mx-auto max-w-[1400px] px-6 md:px-12">
-      <div className="flex flex-col md:flex-row items-center justify-between gap-8 mb-12 pb-12 border-b border-background/10">
-        <img src={logo} alt="Estelar Têxtil" className="h-10 brightness-0 invert opacity-80" />
-        <nav className="flex flex-wrap justify-center gap-8">
+  <footer className="bg-foreground py-12 sm:py-16">
+    <div className="mx-auto max-w-[1400px] px-5 sm:px-8 md:px-12">
+      <div className="flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 mb-10 sm:mb-12 pb-10 sm:pb-12 border-b border-background/10">
+        <img src={logo} alt="Estelar Têxtil" className="h-10 sm:h-12 brightness-0 invert opacity-80" />
+        <nav className="flex flex-wrap justify-center gap-6 sm:gap-8">
           {["Sobre", "Produtos", "Diferenciais", "Contato"].map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase()}`}
-              className="text-[11px] font-body font-medium uppercase tracking-editorial text-background/40 hover:text-background/80 transition-colors"
+              className="text-[11px] font-body font-medium uppercase tracking-editorial text-background/40 hover:text-background/80 transition-colors duration-300"
             >
               {item}
             </a>
           ))}
         </nav>
       </div>
-      <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-        <p className="text-[12px] text-background/30 font-body">
+      <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
+        <p className="text-[11px] sm:text-[12px] text-background/30 font-body">
           © {new Date().getFullYear()} Estelar Têxtil — Decorando seu lar
         </p>
-        <p className="text-[12px] text-background/30 font-body">
+        <p className="text-[11px] sm:text-[12px] text-background/30 font-body">
           Encantado, RS — Brasil
         </p>
       </div>
