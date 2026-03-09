@@ -301,6 +301,6 @@
 }
 
 @keyframes pulseSubtle {
-  0%, 100% { opacity: 0.06; transform: scale(1); }
-  50% { opacity: 0.09; transform: scale(1.05); }
+  0%, 100% { opacity: 0.1; transform: scale(1); }
+  50% { opacity: 0.15; transform: scale(1.05); }
 }
