@@ -6,9 +6,14 @@ const ContactSection = () => {
   const { ref: rightRef, isVisible: rightVisible } = useScrollReveal({ delay: 150 });
 
   return (
-    <section id="contato" className="relative py-20 sm:py-28 md:py-36 bg-background bg-texture-light overflow-hidden">
+    <section id="contato" className="relative py-20 sm:py-28 md:py-36 bg-background bg-texture-light bg-lines overflow-hidden">
       {/* Decorative organic shapes */}
       <div className="organic-shape bg-foreground w-[250px] h-[250px] top-20 -right-16 animate-[floatSlow_30s_ease-in-out_infinite]" style={{ position: 'absolute' }} />
+      <div className="organic-shape bg-foreground w-[180px] h-[180px] bottom-20 left-[5%] animate-[driftRight_25s_ease-in-out_infinite]" style={{ position: 'absolute' }} />
+      {/* Concentric rings */}
+      <div className="bg-rings hidden md:block" style={{ position: 'absolute', bottom: '-100px', left: '-150px' }} />
+      {/* Gradient orb */}
+      <div className="gradient-orb w-[450px] h-[450px] top-10 left-1/3 animate-[pulseSubtle_14s_ease-in-out_infinite]" />
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-5 sm:px-8 md:px-12">
         <div className="grid md:grid-cols-2 gap-10 sm:gap-16 md:gap-24">
