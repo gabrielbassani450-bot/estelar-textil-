@@ -17,7 +17,7 @@ const AboutSection = () => {
       <div className="relative z-10 mx-auto max-w-[1400px] px-5 sm:px-8 md:px-12 grid md:grid-cols-2 gap-10 sm:gap-16 md:gap-24 items-start">
         <div
           ref={leftRef}
-          className={`transition-all duration-700 ${leftVisible ? "animate-fade-up" : "opacity-0 translate-y-6"}`}
+          className={`transition-all duration-700 ${leftVisible ? "animate-fade-up" : "opacity-0"}`}
         >
           <p className="text-[11px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 sm:mb-6 dot-accent">
             Quem Somos
