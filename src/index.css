@@ -254,7 +254,7 @@
   position: absolute;
   border-radius: 50%;
   pointer-events: none;
-  background: radial-gradient(circle, hsl(var(--foreground) / 0.04) 0%, transparent 70%);
+  background: radial-gradient(circle, hsl(var(--foreground) / 0.07) 0%, transparent 70%);
 }
 
 .gradient-orb-light {
