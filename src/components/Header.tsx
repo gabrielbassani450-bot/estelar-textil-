@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/estelar-logo.png";
 
 const navLinks = [
   { label: "Home", href: "#" },
