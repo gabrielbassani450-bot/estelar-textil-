@@ -17,6 +17,12 @@ const Footer = () => (
           ))}
         </nav>
       </div>
+      {/* Decorative separator */}
+      <div className="flex items-center justify-center gap-3 mb-8">
+        <div className="w-8 h-px bg-background/10" />
+        <div className="w-1 h-1 rounded-full bg-background/15" />
+        <div className="w-8 h-px bg-background/10" />
+      </div>
       <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
         <p className="text-[11px] sm:text-[12px] text-background/30 font-body">
           © {new Date().getFullYear()} Estelar Têxtil — Decorando seu lar

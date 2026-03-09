@@ -75,12 +75,12 @@ const ProductBlock = ({
               {subtitle}
             </p>
           )}
-          <h3 className={`text-2xl sm:text-3xl md:text-4xl font-display font-light mb-5 sm:mb-6 ${
-            bgDark ? "text-background" : "text-foreground"
+          <h3 className={`text-2xl sm:text-3xl md:text-4xl font-display font-light mb-5 sm:mb-6 title-accent ${
+            bgDark ? "text-background title-accent-light" : "text-foreground"
           }`}>
             {title}
           </h3>
-          <p className={`leading-relaxed font-body text-[13px] sm:text-[14px] mb-6 sm:mb-8 ${
+          <p className={`leading-relaxed font-body text-[13px] sm:text-[14px] mb-6 sm:mb-8 mt-2 ${
             bgDark ? "text-background/70" : "text-muted-foreground"
           }`}>
             {description}
@@ -91,10 +91,10 @@ const ProductBlock = ({
             {benefits.map((b) => (
               <span
                 key={b}
-                className={`px-3 sm:px-4 py-1.5 text-[10px] sm:text-[11px] font-body font-medium uppercase tracking-wide-custom border transition-colors duration-300 ${
+                className={`px-3 sm:px-4 py-1.5 text-[10px] sm:text-[11px] font-body font-medium uppercase tracking-wide-custom border transition-all duration-300 ${
                   bgDark
-                    ? "border-background/20 text-background/80 hover:border-background/40"
-                    : "border-foreground/15 text-foreground/70 hover:border-foreground/30"
+                    ? "border-background/20 text-background/80 hover:border-background/40 hover:bg-background/5"
+                    : "border-foreground/15 text-foreground/70 hover:border-foreground/30 hover:bg-foreground/[0.03]"
                 }`}
               >
                 {b}

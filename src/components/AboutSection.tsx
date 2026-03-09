@@ -5,16 +5,20 @@ const AboutSection = () => {
   const { ref: rightRef, isVisible: rightVisible } = useScrollReveal({ delay: 150 });
 
   return (
-    <section id="sobre" className="py-20 sm:py-28 md:py-36 bg-background">
-      <div className="mx-auto max-w-[1400px] px-5 sm:px-8 md:px-12 grid md:grid-cols-2 gap-10 sm:gap-16 md:gap-24 items-start">
+    <section id="sobre" className="relative py-20 sm:py-28 md:py-36 bg-background bg-texture-light section-divider overflow-hidden">
+      {/* Decorative organic shape */}
+      <div className="organic-shape bg-foreground w-[300px] h-[300px] -top-20 -right-20 animate-[floatSlow_25s_ease-in-out_infinite]" style={{ position: 'absolute' }} />
+      <div className="organic-shape bg-foreground w-[200px] h-[200px] bottom-10 -left-10" style={{ position: 'absolute' }} />
+
+      <div className="relative z-10 mx-auto max-w-[1400px] px-5 sm:px-8 md:px-12 grid md:grid-cols-2 gap-10 sm:gap-16 md:gap-24 items-start">
         <div
           ref={leftRef}
           className={`transition-all duration-700 ${leftVisible ? "animate-fade-up" : "opacity-0 translate-y-6"}`}
         >
-          <p className="text-[11px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 sm:mb-6">
+          <p className="text-[11px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 sm:mb-6 dot-accent">
             Quem Somos
           </p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display font-light text-foreground leading-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display font-light text-foreground leading-tight title-accent">
             Estelar Têxtil
           </h2>
         </div>

@@ -104,6 +104,82 @@
   z-index: 0;
 }
 
+/* Light texture for light sections */
+.bg-texture-light {
+  position: relative;
+}
+.bg-texture-light::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23000000' fill-opacity='0.015'%3E%3Ccircle cx='20' cy='20' r='1'/%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Section divider - elegant curve */
+.section-divider {
+  position: relative;
+}
+.section-divider::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, hsl(var(--foreground) / 0.12), transparent);
+}
+
+/* Title accent underline */
+.title-accent {
+  position: relative;
+  display: inline-block;
+}
+.title-accent::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 40px;
+  height: 1.5px;
+  background: linear-gradient(90deg, hsl(var(--foreground) / 0.3), transparent);
+}
+
+.title-accent-center::after {
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  background: linear-gradient(90deg, transparent, hsl(var(--foreground) / 0.3), transparent);
+}
+
+.title-accent-light::after {
+  background: linear-gradient(90deg, hsl(var(--background) / 0.3), transparent);
+}
+
+.title-accent-light-center::after {
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  background: linear-gradient(90deg, transparent, hsl(var(--background) / 0.25), transparent);
+}
+
+/* Decorative dot accent */
+.dot-accent::before {
+  content: '';
+  display: block;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: hsl(var(--foreground) / 0.15);
+  margin: 0 auto 16px;
+}
+
+.dot-accent-light::before {
+  background: hsl(var(--background) / 0.2);
+}
+
 /* Button hover glow */
 .btn-glow {
   position: relative;
@@ -121,6 +197,15 @@
   transform: translateX(100%);
 }
 
+/* Organic floating shapes */
+.organic-shape {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  opacity: 0.035;
+}
+
 @keyframes slowDrift {
   0%, 100% {
     transform: scale(1.05) translate(0, 0);
@@ -134,4 +219,9 @@
   75% {
     transform: scale(1.09) translate(0.5%, 0.5%);
   }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(10px, -15px); }
 }

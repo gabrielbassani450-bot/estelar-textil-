@@ -19,8 +19,8 @@ const DifferentialCard = ({ icon: Icon, title, desc, index }: { icon: typeof Shi
         isVisible ? "animate-fade-up" : "opacity-0"
       }`}
     >
-      <div className="mx-auto flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center">
-        <Icon className="h-6 w-6 sm:h-7 sm:w-7 text-background/40 group-hover:text-background/70 transition-colors duration-300" strokeWidth={1.2} />
+      <div className="mx-auto flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center border border-background/10 rounded-full transition-all duration-300 group-hover:border-background/20 group-hover:scale-105">
+        <Icon className="h-5 w-5 sm:h-6 sm:w-6 text-background/40 group-hover:text-background/70 transition-colors duration-300" strokeWidth={1.2} />
       </div>
       <h3 className="font-display text-lg sm:text-xl text-background font-light">{title}</h3>
       <p className="text-[12px] sm:text-[13px] text-background/50 leading-relaxed font-body">{desc}</p>
@@ -40,10 +40,10 @@ const DifferentialsSection = () => {
             headerVisible ? "animate-fade-up" : "opacity-0"
           }`}
         >
-          <p className="text-[11px] font-body font-medium uppercase tracking-editorial text-background/40 mb-4">
+          <p className="text-[11px] font-body font-medium uppercase tracking-editorial text-background/40 mb-4 dot-accent-light">
             Por que escolher a Estelar
           </p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-light text-background">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-light text-background title-accent title-accent-light-center">
             Nossos Diferenciais
           </h2>
         </div>
