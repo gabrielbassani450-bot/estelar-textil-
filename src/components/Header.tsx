@@ -29,7 +29,7 @@ const Header = () => {
     >
       <div className="mx-auto flex items-center justify-between px-6 md:px-12 py-4 max-w-[1400px]">
         <a href="#">
-          <img src={logo} alt="Estelar Têxtil" className="h-20 md:h-24" />
+          <img src={logo} alt="Estelar Têxtil" className="h-10 sm:h-12 md:h-14 lg:h-16" />
         </a>
 
         {/* Desktop Nav */}
