@@ -1,7 +1,9 @@
+import React from "react";
 import { MessageCircle } from "lucide-react";
 
-const WhatsAppButton = () => (
+const WhatsAppButton = React.forwardRef<HTMLAnchorElement>((_, ref) => (
   <a
+    ref={ref}
     href="https://wa.link/ghngbe"
     target="_blank"
     rel="noopener noreferrer"
@@ -11,6 +13,8 @@ const WhatsAppButton = () => (
   >
     <MessageCircle className="h-7 w-7 sm:h-8 sm:w-8 text-white" />
   </a>
-);
+));
+
+WhatsAppButton.displayName = "WhatsAppButton";
 
 export default WhatsAppButton;

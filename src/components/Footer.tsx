@@ -1,7 +1,8 @@
+import React from "react";
 import logo from "@/assets/estelar-logo.png";
 
-const Footer = () => (
-  <footer className="bg-foreground py-12 sm:py-16">
+const Footer = React.forwardRef<HTMLElement>((_, ref) => (
+  <footer ref={ref} className="bg-foreground py-12 sm:py-16">
     <div className="mx-auto max-w-[1400px] px-5 sm:px-8 md:px-12">
       <div className="flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 mb-10 sm:mb-12 pb-10 sm:pb-12 border-b border-background/10">
         <img src={logo} alt="Estelar Têxtil" className="h-10 sm:h-12 brightness-0 invert opacity-80" />
@@ -33,6 +34,8 @@ const Footer = () => (
       </div>
     </div>
   </footer>
-);
+));
+
+Footer.displayName = "Footer";
 
 export default Footer;
