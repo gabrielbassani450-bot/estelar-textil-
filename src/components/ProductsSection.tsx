@@ -6,8 +6,8 @@ import fibra1kg from "@/assets/fibra-1kg.png";
 import margaridaEmbalagem from "@/assets/margarida-embalagem.png";
 import margaridaTravesseiro from "@/assets/margarida-travesseiro.png";
 import travesseiroAgarradinho from "@/assets/travesseiro-agarradinho.png";
-import manta from "@/assets/manta.jpg";
-import manta2 from "@/assets/manta2.jpg";
+import manta from "@/assets/manta.png";
+import manta2 from "@/assets/manta2.png";
 
 interface ProductSectionProps {
   title: string;
