@@ -27,9 +27,9 @@ const Header = () => {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-[70] transition-all duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-[70] transition-[backdrop-filter,box-shadow] duration-500 ${
         mobileOpen
-          ? "bg-background"
+          ? "bg-background shadow-sm"
           : scrolled
             ? "bg-background/95 backdrop-blur-md shadow-sm"
             : "bg-transparent"
@@ -81,7 +81,7 @@ const Header = () => {
         }`}
         style={{ paddingTop: "80px" }}
       >
-        <nav className="flex flex-col px-6 py-8 gap-1">
+        <nav className={`flex flex-col px-6 py-8 gap-1 ${mobileOpen ? "animate-fade-in" : ""}`}>
           {navLinks.map((link, i) => (
             <a
               key={link.label}
