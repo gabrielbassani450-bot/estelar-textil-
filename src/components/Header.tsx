@@ -37,7 +37,7 @@ const Header = () => {
     >
       <div className={`mx-auto flex items-center justify-between px-5 sm:px-8 md:px-12 max-w-[1400px] transition-all duration-300 ${scrolled && !mobileOpen ? "py-2 sm:py-2.5" : "py-3 sm:py-4"}`}>
         <a href="#">
-          <img src={logo} alt="Estelar Têxtil" className={`transition-all duration-300 ${scrolled && !mobileOpen ? "h-10 sm:h-11 md:h-12 lg:h-14" : "h-14 sm:h-16 md:h-[72px] lg:h-20"}`} />
+          <img src={logo} alt="Estelar Têxtil" className={`transition-all duration-300 ${scrolled && !mobileOpen ? "h-12 sm:h-11 md:h-12 lg:h-14" : "h-16 sm:h-16 md:h-[72px] lg:h-20"}`} />
         </a>
 
         {/* Desktop Nav */}
