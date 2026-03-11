@@ -27,11 +27,11 @@ const Header = () => {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-[70] transition-shadow duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-[70] transition-[backdrop-filter,box-shadow] duration-500 ${
         mobileOpen
           ? "bg-background shadow-sm"
           : scrolled
-            ? "bg-background/95 lg:backdrop-blur-md shadow-sm"
+            ? "bg-background/95 backdrop-blur-md shadow-sm"
             : "bg-transparent"
       }`}
     >
@@ -76,12 +76,12 @@ const Header = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`lg:hidden fixed inset-0 top-0 z-[60] h-dvh bg-background ${
+        className={`lg:hidden fixed inset-0 top-0 bg-background ${
           mobileOpen ? "block" : "hidden"
         }`}
         style={{ paddingTop: "80px" }}
       >
-        <nav className={`flex flex-col px-6 py-8 gap-1 ${mobileOpen ? "animate-slide-in-right" : ""}`}>
+        <nav className={`flex flex-col px-6 py-8 gap-1 ${mobileOpen ? "animate-fade-in" : ""}`}>
           {navLinks.map((link, i) => (
             <a
               key={link.label}
