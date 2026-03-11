@@ -32,6 +32,11 @@ const Footer = React.forwardRef<HTMLElement>((_, ref) => (
           Encantado, RS — Brasil
         </p>
       </div>
+      <div className="mt-6 text-center">
+        <p className="text-[10px] sm:text-[11px] text-background/20 font-body">
+          Desenvolvido por <span className="text-background/30">Silencode</span>
+        </p>
+      </div>
     </div>
   </footer>
 ));
