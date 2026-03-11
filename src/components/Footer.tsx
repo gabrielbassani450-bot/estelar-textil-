@@ -34,7 +34,7 @@ const Footer = React.forwardRef<HTMLElement>((_, ref) => (
       </div>
       <div className="mt-6 text-center">
         <p className="text-[10px] sm:text-[11px] text-background/20 font-body">
-          Desenvolvido por <span className="text-background/30">Silencode</span>
+          Desenvolvido por <a href="https://silencode.com.br" target="_blank" rel="noopener noreferrer" className="text-background/30 hover:text-background/50 transition-colors duration-300">Silencode</a>
         </p>
       </div>
     </div>
