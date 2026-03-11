@@ -27,11 +27,11 @@ const Header = () => {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-[70] transition-[backdrop-filter,box-shadow] duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-[70] transition-shadow duration-500 ${
         mobileOpen
           ? "bg-background shadow-sm"
           : scrolled
-            ? "bg-background/95 backdrop-blur-md shadow-sm"
+            ? "bg-background/95 lg:backdrop-blur-md shadow-sm"
             : "bg-transparent"
       }`}
     >
