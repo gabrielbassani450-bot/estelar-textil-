@@ -87,14 +87,14 @@ const ProductBlock = ({
           </p>
 
           {/* Benefits */}
-          <div className="flex flex-wrap gap-2 mb-6 sm:mb-8">
+          <div className="relative z-10 flex flex-wrap gap-2 mb-6 sm:mb-8">
             {benefits.map((b) => (
               <span
                 key={b}
-                className={`px-3 sm:px-4 py-1.5 text-[10px] sm:text-[11px] font-body font-medium uppercase tracking-wide-custom border transition-all duration-300 ${
+                className={`px-3 sm:px-4 py-1.5 text-[10px] sm:text-[11px] font-body font-medium uppercase tracking-wide-custom border transition-all duration-300 cursor-default ${
                   bgDark
-                    ? "border-background/20 text-background/80 hover:border-background/40 hover:bg-background/5"
-                    : "border-foreground/15 text-foreground/70 hover:border-foreground/30 hover:bg-foreground/[0.03]"
+                    ? "border-background/20 text-background/80 bg-foreground hover:bg-background hover:text-foreground hover:border-background"
+                    : "border-foreground/15 text-foreground/70 bg-card hover:bg-foreground hover:text-background hover:border-foreground"
                 }`}
               >
                 {b}
