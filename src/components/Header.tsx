@@ -28,9 +28,11 @@ const Header = () => {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        scrolled
-          ? "bg-background/95 backdrop-blur-md shadow-sm"
-          : "bg-transparent"
+        mobileOpen
+          ? "bg-background"
+          : scrolled
+            ? "bg-background/95 backdrop-blur-md shadow-sm"
+            : "bg-transparent"
       }`}
     >
       <div className="mx-auto flex items-center justify-between px-5 sm:px-8 md:px-12 py-3 sm:py-4 max-w-[1400px]">
