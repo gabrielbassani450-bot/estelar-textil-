@@ -76,12 +76,12 @@ const Header = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`lg:hidden fixed inset-0 top-0 bg-background ${
+        className={`lg:hidden fixed inset-0 top-0 z-[60] h-dvh bg-background ${
           mobileOpen ? "block" : "hidden"
         }`}
         style={{ paddingTop: "80px" }}
       >
-        <nav className={`flex flex-col px-6 py-8 gap-1 ${mobileOpen ? "animate-fade-in" : ""}`}>
+        <nav className={`flex flex-col px-6 py-8 gap-1 ${mobileOpen ? "animate-slide-in-right" : ""}`}>
           {navLinks.map((link, i) => (
             <a
               key={link.label}
