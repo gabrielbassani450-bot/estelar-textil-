@@ -76,8 +76,8 @@ const Header = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`lg:hidden fixed inset-0 top-0 bg-background transition-all duration-500 ease-in-out ${
-          mobileOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+        className={`lg:hidden fixed inset-0 top-0 bg-background ${
+          mobileOpen ? "block" : "hidden"
         }`}
         style={{ paddingTop: "80px" }}
       >
