@@ -25,7 +25,7 @@ const ContactSection = () => {
             <p className="text-[13px] sm:text-[11px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 sm:mb-6 dot-accent">
               Contato
             </p>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-light text-foreground leading-tight mb-6 sm:mb-8 title-accent">
+            <h2 className="text-[2rem] sm:text-4xl md:text-5xl font-display font-light text-foreground leading-tight mb-6 sm:mb-8 title-accent">
               Fale Conosco
             </h2>
             <p className="text-muted-foreground font-body text-[14px] sm:text-[15px] leading-relaxed mb-8 sm:mb-10">
