@@ -75,7 +75,7 @@ const ProductBlock = ({
               {subtitle}
             </p>
           )}
-          <h3 className={`text-2xl sm:text-3xl md:text-4xl font-display font-light mb-5 sm:mb-6 title-accent ${
+          <h3 className={`text-[1.625rem] sm:text-3xl md:text-4xl font-display font-light mb-5 sm:mb-6 title-accent ${
             bgDark ? "text-background title-accent-light" : "text-foreground"
           }`}>
             {title}
