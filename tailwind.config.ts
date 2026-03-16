@@ -66,8 +66,8 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       fontFamily: {
-        display: ["'Cormorant Garamond'", "serif"],
-        body: ["'Montserrat'", "sans-serif"],
+        display: ["-apple-system", "'SF Pro Display'", "'Helvetica Neue'", "Helvetica", "Arial", "sans-serif"],
+        body: ["-apple-system", "'SF Pro Text'", "'Helvetica Neue'", "Helvetica", "Arial", "sans-serif"],
       },
       keyframes: {
         "accordion-down": {
