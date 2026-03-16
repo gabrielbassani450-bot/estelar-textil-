@@ -22,7 +22,7 @@ const AboutSection = () => {
           <p className="text-[13px] sm:text-[11px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 sm:mb-6 dot-accent">
             Quem Somos
           </p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display font-light text-foreground leading-tight title-accent">
+          <h2 className="text-[2rem] sm:text-4xl md:text-5xl lg:text-6xl font-display font-light text-foreground leading-tight title-accent">
             Estelar Têxtil
           </h2>
         </div>
