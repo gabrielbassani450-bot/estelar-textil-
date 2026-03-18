@@ -19,7 +19,7 @@ const AboutSection = () => {
           ref={leftRef}
           className={`transition-all duration-700 ${leftVisible ? "animate-fade-up" : "opacity-0"}`}
         >
-          <p className="text-[13px] sm:text-[12px] md:text-[13px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 sm:mb-6 dot-accent">
+          <p className="text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 sm:mb-6 dot-accent">
             Quem Somos
           </p>
           <h2 className="text-[2rem] sm:text-4xl md:text-5xl lg:text-6xl font-display font-light text-foreground leading-tight title-accent">
