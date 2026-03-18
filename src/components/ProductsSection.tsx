@@ -104,7 +104,7 @@ const ProductBlock = ({
 
           {/* Details */}
           <div className={`space-y-2.5 sm:space-y-3 text-[14px] sm:text-[14px] md:text-[16px] font-body border-t pt-5 sm:pt-6 ${
-            bgDark ? "border-background/10" : "border-border"
+            bgDark ? "border-foreground/10" : "border-border"
           }`}>
             {details.map((d) => (
               <div key={d.label} className="flex flex-col sm:flex-row sm:gap-2">
