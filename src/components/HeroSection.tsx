@@ -1,13 +1,13 @@
 import heroBed from "@/assets/hero-bed-new.jpeg";
 
 const HeroSection = () => (
-  <section className="relative min-h-screen flex items-end sm:items-center justify-center overflow-hidden bg-warm-cream">
+  <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-warm-cream">
     {/* Background image */}
     <div className="absolute inset-0">
       <img
         src={heroBed}
         alt="Cama com travesseiros e manta"
-        className="w-full h-full object-cover object-center sm:object-bottom opacity-70"
+        className="w-full h-full object-cover object-[center_60%] opacity-70"
         loading="eager"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-warm-cream/40 via-transparent to-warm-cream/80" />
