@@ -59,7 +59,7 @@ const ContactSection = () => {
             </div>
             <div className="flex items-start gap-4 sm:gap-5 pb-6 sm:pb-8 border-b border-border group hover:pl-1 transition-all duration-300">
               <Phone className="h-5 w-5 text-foreground/40 mt-0.5 shrink-0 group-hover:text-foreground/70 transition-colors" strokeWidth={1.5} />
-              <div className="text-[15px] sm:text-[14px]">
+              <div className="text-[15px] sm:text-[15px] md:text-[16px]">
                 <p className="font-medium text-foreground mb-1 uppercase tracking-wide-custom text-[13px] sm:text-[11px]">Telefone</p>
                 <p className="text-muted-foreground">(51) 99618-0861</p>
               </div>
