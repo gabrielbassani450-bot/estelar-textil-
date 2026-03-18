@@ -67,7 +67,7 @@ export default {
       },
       fontFamily: {
         display: ["'Cinzel'", "serif"],
-        body: ["'Montserrat'", "sans-serif"],
+        body: ["'Calibri'", "'Carlito'", "'Segoe UI'", "sans-serif"],
       },
       keyframes: {
         "accordion-down": {
