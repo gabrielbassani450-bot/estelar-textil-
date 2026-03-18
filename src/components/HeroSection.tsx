@@ -27,7 +27,7 @@ const HeroSection = () => (
 
     {/* Content */}
     <div className="relative z-10 text-center px-5 sm:px-8 max-w-4xl mx-auto">
-      <p className="text-[12px] sm:text-[12px] md:text-[13px] font-body font-medium uppercase tracking-editorial text-foreground/50 mb-6 sm:mb-8 animate-fade-in dot-accent">
+      <p className="text-[12px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-foreground/50 mb-6 sm:mb-8 animate-fade-in dot-accent">
         Decorando seu lar
       </p>
       <h1 className="text-[2.25rem] sm:text-5xl md:text-6xl lg:text-8xl font-display font-light text-foreground leading-[1.08] mb-6 sm:mb-8 animate-fade-up text-balance">
