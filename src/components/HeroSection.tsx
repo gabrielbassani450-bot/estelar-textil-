@@ -5,7 +5,7 @@ const HeroSection = () => (
     {/* Background image */}
     <div className="absolute inset-0">
       <img
-        src={heroFabric}
+        src={heroBed}
         alt="Tecido flutuante"
         className="w-full h-full object-cover opacity-60 animate-[slowDrift_20s_ease-in-out_infinite]"
         loading="eager"
