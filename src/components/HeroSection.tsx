@@ -1,4 +1,4 @@
-import heroFabric from "@/assets/hero-fabric.png";
+import heroBed from "@/assets/hero-bed-new.jpeg";
 
 const HeroSection = () => (
   <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-warm-cream">
