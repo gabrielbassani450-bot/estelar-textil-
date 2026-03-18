@@ -32,7 +32,7 @@ const DifferentialsSection = () => {
   const { ref: headerRef, isVisible: headerVisible } = useScrollReveal();
 
   return (
-    <section id="diferenciais" className="relative py-20 sm:py-28 md:py-36 bg-background bg-texture-light bg-lines bg-diamond-light section-divider overflow-hidden">
+    <section id="diferenciais" className="relative py-20 sm:py-28 md:py-36 bg-warm-beige bg-texture-light bg-lines section-divider overflow-hidden">
       <div className="relative z-10 mx-auto max-w-[1400px] px-5 sm:px-8 md:px-12">
         <div
           ref={headerRef}
