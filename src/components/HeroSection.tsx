@@ -34,7 +34,7 @@ const HeroSection = () => (
         Conforto e qualidade<br className="hidden sm:block" />
         <span className="italic"> em cada fibra</span>
       </h1>
-      <p className="text-[15px] sm:text-[16px] md:text-[17px] font-body text-muted-foreground max-w-xl mx-auto leading-relaxed mb-10 sm:mb-12 animate-fade-up" style={{ animationDelay: "0.15s" }}>
+      <p className="text-[15px] sm:text-[16px] md:text-[18px] font-body text-muted-foreground max-w-xl mx-auto leading-relaxed mb-10 sm:mb-12 animate-fade-up" style={{ animationDelay: "0.15s" }}>
         Referência em fibra de poliéster siliconada. Travesseiros, almofadas, mantas e fibra com alta performance e durabilidade.
       </p>
       <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
