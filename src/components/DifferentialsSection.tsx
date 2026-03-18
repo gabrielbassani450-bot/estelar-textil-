@@ -15,15 +15,15 @@ const DifferentialCard = ({ icon: Icon, title, desc, index }: { icon: typeof Shi
   return (
     <div
       ref={ref}
-      className={`bg-foreground p-6 sm:p-8 md:p-10 text-center space-y-4 sm:space-y-5 transition-all duration-500 hover:bg-foreground/90 group ${
+      className={`bg-background p-6 sm:p-8 md:p-10 text-center space-y-4 sm:space-y-5 transition-all duration-500 hover:bg-accent/30 group ${
         isVisible ? "animate-fade-up" : "opacity-0"
       }`}
     >
-      <div className="mx-auto flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center border border-background/10 rounded-full transition-all duration-300 group-hover:border-background/20 group-hover:scale-105">
-        <Icon className="h-5 w-5 sm:h-6 sm:w-6 text-background/40 group-hover:text-background/70 transition-colors duration-300" strokeWidth={1.2} />
+      <div className="mx-auto flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center border border-foreground/10 rounded-full transition-all duration-300 group-hover:border-foreground/20 group-hover:scale-105">
+        <Icon className="h-5 w-5 sm:h-6 sm:w-6 text-foreground/40 group-hover:text-foreground/70 transition-colors duration-300" strokeWidth={1.2} />
       </div>
-      <h3 className="font-display text-xl sm:text-xl text-background font-light">{title}</h3>
-      <p className="text-[14px] sm:text-[14px] md:text-[16px] text-background/50 leading-relaxed font-body">{desc}</p>
+      <h3 className="font-display text-xl sm:text-xl text-foreground font-light">{title}</h3>
+      <p className="text-[14px] sm:text-[14px] md:text-[16px] text-muted-foreground leading-relaxed font-body">{desc}</p>
     </div>
   );
 };
@@ -32,7 +32,7 @@ const DifferentialsSection = () => {
   const { ref: headerRef, isVisible: headerVisible } = useScrollReveal();
 
   return (
-    <section id="diferenciais" className="relative py-20 sm:py-28 md:py-36 bg-foreground overflow-hidden">
+    <section id="diferenciais" className="relative py-20 sm:py-28 md:py-36 bg-background bg-texture-light bg-lines bg-diamond-light section-divider overflow-hidden">
       <div className="relative z-10 mx-auto max-w-[1400px] px-5 sm:px-8 md:px-12">
         <div
           ref={headerRef}
@@ -40,15 +40,15 @@ const DifferentialsSection = () => {
             headerVisible ? "animate-fade-up" : "opacity-0"
           }`}
         >
-          <p className="text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-background/40 mb-4 dot-accent-light">
+          <p className="text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 dot-accent">
             Por que escolher a Estelar
           </p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-light text-background title-accent title-accent-light-center">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-light text-foreground title-accent">
             Nossos Diferenciais
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-px bg-background/10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-px bg-foreground/5">
           {differentials.map(({ icon, title, desc }, i) => (
             <DifferentialCard key={i} icon={icon} title={title} desc={desc} index={i} />
           ))}
