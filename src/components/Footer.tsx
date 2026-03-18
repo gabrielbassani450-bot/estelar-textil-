@@ -28,7 +28,7 @@ const Footer = React.forwardRef<HTMLElement>((_, ref) => (
         <p className="text-[13px] sm:text-[13px] md:text-[15px] text-background/30 font-body">
           © {new Date().getFullYear()} Estelar Têxtil — Decorando seu lar
         </p>
-        <p className="text-[13px] sm:text-[13px] md:text-[14px] text-background/30 font-body">
+        <p className="text-[13px] sm:text-[13px] md:text-[15px] text-background/30 font-body">
           Encantado, RS — Brasil
         </p>
       </div>
