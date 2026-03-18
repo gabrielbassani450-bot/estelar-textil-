@@ -1,11 +1,11 @@
-import heroFabric from "@/assets/hero-fabric.png";
+import heroBed from "@/assets/hero-bed-new.jpeg";
 
 const HeroSection = () => (
   <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-warm-cream">
     {/* Background image */}
     <div className="absolute inset-0">
       <img
-        src={heroFabric}
+        src={heroBed}
         alt="Tecido flutuante"
         className="w-full h-full object-cover opacity-60 animate-[slowDrift_20s_ease-in-out_infinite]"
         loading="eager"
