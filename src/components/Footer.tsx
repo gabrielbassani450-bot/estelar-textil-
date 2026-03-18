@@ -11,7 +11,7 @@ const Footer = React.forwardRef<HTMLElement>((_, ref) => (
             <a
               key={item}
               href={`#${item.toLowerCase()}`}
-              className="text-[13px] sm:text-[12px] md:text-[13px] font-body font-medium uppercase tracking-editorial text-background/40 hover:text-background/80 transition-colors duration-300"
+              className="text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-background/40 hover:text-background/80 transition-colors duration-300"
             >
               {item}
             </a>
