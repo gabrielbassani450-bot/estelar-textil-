@@ -228,7 +228,7 @@ const products: ProductSectionProps[] = [
 const ProductsSection = () => (
   <div id="produtos">
     {products.map((product, i) => (
-      <ProductBlock key={i} {...product} />
+      <ProductBlock key={i} {...product} isFirst={i === 0} isLast={i === products.length - 1} />
     ))}
   </div>
 );
