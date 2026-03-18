@@ -80,7 +80,7 @@ const ProductBlock = ({
           }`}>
             {title}
           </h3>
-          <p className={`leading-relaxed font-body text-[15px] sm:text-[15px] md:text-[16px] mb-6 sm:mb-8 mt-2 ${
+          <p className={`leading-relaxed font-body text-[15px] sm:text-[15px] md:text-[17px] mb-6 sm:mb-8 mt-2 ${
             bgDark ? "text-background/70" : "text-muted-foreground"
           }`}>
             {description}
