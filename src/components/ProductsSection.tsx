@@ -109,7 +109,7 @@ const ProductBlock = ({
             {details.map((d) => (
               <div key={d.label} className="flex flex-col sm:flex-row sm:gap-2">
                 <span className={`font-semibold uppercase tracking-wide-custom shrink-0 ${
-                  bgDark ? "text-background/60" : "text-foreground"
+                  bgDark ? "text-foreground/60" : "text-foreground"
                 }`}>{d.label}:</span>
                 <span className={bgDark ? "text-background/50" : "text-muted-foreground"}>
                   {d.value}
