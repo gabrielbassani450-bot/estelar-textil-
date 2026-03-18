@@ -1,17 +1,14 @@
 import heroBed from "@/assets/hero-bed-new.jpeg";
 
 const HeroSection = () => (
-  <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-warm-cream">
+  <section className="relative min-h-screen flex items-end sm:items-center justify-center overflow-hidden bg-warm-cream">
     {/* Background image */}
     <div className="absolute inset-0">
       <img
         src={heroBed}
-        alt="Tecido flutuante"
-        className="w-full h-full object-cover opacity-60 animate-[slowDrift_20s_ease-in-out_infinite]"
+        alt="Cama com travesseiros e manta"
+        className="w-full h-full object-cover object-center sm:object-bottom opacity-70"
         loading="eager"
-        style={{
-          animation: "slowDrift 20s ease-in-out infinite",
-        }}
       />
       <div className="absolute inset-0 bg-gradient-to-b from-warm-cream/40 via-transparent to-warm-cream/80" />
     </div>
@@ -26,7 +23,7 @@ const HeroSection = () => (
     <div className="gradient-orb w-[400px] h-[400px] bottom-20 right-0 animate-[driftRight_20s_ease-in-out_infinite]" />
 
     {/* Content */}
-    <div className="relative z-10 text-center px-5 sm:px-8 max-w-4xl mx-auto">
+    <div className="relative z-10 text-center px-5 sm:px-8 max-w-4xl mx-auto pb-20 sm:pb-0">
       <p className="text-[12px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-foreground/50 mb-6 sm:mb-8 animate-fade-in dot-accent">
         Decorando seu lar
       </p>
