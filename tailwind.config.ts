@@ -49,6 +49,7 @@ export default {
         },
         "warm-cream": "hsl(var(--warm-cream))",
         "warm-beige": "hsl(var(--warm-beige))",
+        "warm-blush": "hsl(var(--warm-blush))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
