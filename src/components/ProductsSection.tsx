@@ -70,7 +70,7 @@ const ProductBlock = ({
         >
           {subtitle && (
             <p className={`text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial mb-3 sm:mb-4 ${
-              bgDark ? "text-background/50" : "text-muted-foreground"
+              bgDark ? "text-foreground/50" : "text-muted-foreground"
             }`}>
               {subtitle}
             </p>
