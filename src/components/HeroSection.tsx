@@ -7,10 +7,10 @@ const HeroSection = () => (
       <img
         src={heroBed}
         alt="Cama com travesseiros e manta"
-        className="w-full h-full object-cover object-[center_60%] opacity-70"
+        className="w-full h-full object-cover object-[center_40%] sm:object-[center_50%] opacity-70"
         loading="eager"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-warm-cream/40 via-transparent to-warm-cream/80" />
+      <div className="absolute inset-0 bg-gradient-to-b from-warm-cream/30 via-warm-cream/10 to-warm-cream/70" />
     </div>
 
     {/* Subtle geometric accents */}
@@ -23,18 +23,18 @@ const HeroSection = () => (
     <div className="gradient-orb w-[400px] h-[400px] bottom-20 right-0 animate-[driftRight_20s_ease-in-out_infinite]" />
 
     {/* Content */}
-    <div className="relative z-10 text-center px-5 sm:px-8 max-w-4xl mx-auto pb-20 sm:pb-0">
-      <h1 className="text-[2.25rem] sm:text-5xl md:text-6xl lg:text-8xl font-display font-light text-foreground leading-[1.08] mb-6 sm:mb-8 animate-fade-up text-balance">
+    <div className="relative z-10 text-center px-6 sm:px-8 max-w-3xl mx-auto pt-20 sm:pt-0">
+      <h1 className="text-[2rem] sm:text-4xl md:text-5xl lg:text-6xl font-display font-light text-foreground leading-[1.12] mb-5 sm:mb-7 animate-fade-up text-balance">
         Conforto e qualidade<br className="hidden sm:block" />
         <span className="italic"> em cada fibra</span>
       </h1>
-      <p className="text-[15px] sm:text-[16px] md:text-[18px] font-body text-muted-foreground max-w-xl mx-auto leading-relaxed mb-10 sm:mb-12 animate-fade-up" style={{ animationDelay: "0.15s" }}>
+      <p className="text-[14px] sm:text-[15px] md:text-[16px] font-body text-muted-foreground max-w-md mx-auto leading-relaxed mb-8 sm:mb-10 animate-fade-up" style={{ animationDelay: "0.15s" }}>
         Referência em fibra de poliéster siliconada. Travesseiros, almofadas, mantas e fibra com alta performance e durabilidade.
       </p>
       <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
         <a
           href="#contato"
-          className="btn-glow inline-flex items-center justify-center bg-foreground px-8 sm:px-10 py-4 text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-background hover:bg-foreground/85 transition-all duration-300"
+          className="btn-glow inline-flex items-center justify-center bg-foreground px-8 sm:px-10 py-3.5 text-[12px] sm:text-[12px] md:text-[13px] font-body font-medium uppercase tracking-editorial text-background hover:bg-foreground/85 transition-all duration-300"
         >
           Solicitar Orçamento
         </a>
@@ -42,7 +42,7 @@ const HeroSection = () => (
           href="https://wa.link/ghngbe"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center border border-foreground/20 px-8 sm:px-10 py-4 text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-foreground hover:bg-foreground hover:text-background transition-all duration-300"
+          className="inline-flex items-center justify-center border border-foreground/20 px-8 sm:px-10 py-3.5 text-[12px] sm:text-[12px] md:text-[13px] font-body font-medium uppercase tracking-editorial text-foreground hover:bg-foreground hover:text-background transition-all duration-300"
         >
           Falar no WhatsApp
         </a>
