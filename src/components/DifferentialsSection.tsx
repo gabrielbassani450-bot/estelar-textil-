@@ -40,7 +40,7 @@ const DifferentialsSection = () => {
             headerVisible ? "animate-fade-up" : "opacity-0"
           }`}
         >
-          <p className="text-[13px] sm:text-[11px] font-body font-medium uppercase tracking-editorial text-background/40 mb-4 dot-accent-light">
+          <p className="text-[13px] sm:text-[12px] md:text-[13px] font-body font-medium uppercase tracking-editorial text-background/40 mb-4 dot-accent-light">
             Por que escolher a Estelar
           </p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-light text-background title-accent title-accent-light-center">
