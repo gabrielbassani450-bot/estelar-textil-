@@ -111,7 +111,7 @@ const ProductBlock = ({
                 <span className={`font-semibold uppercase tracking-wide-custom shrink-0 ${
                   bgDark ? "text-foreground/60" : "text-foreground"
                 }`}>{d.label}:</span>
-                <span className={bgDark ? "text-background/50" : "text-muted-foreground"}>
+                <span className={bgDark ? "text-foreground/50" : "text-muted-foreground"}>
                   {d.value}
                 </span>
               </div>
