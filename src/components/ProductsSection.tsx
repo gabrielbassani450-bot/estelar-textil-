@@ -18,6 +18,8 @@ interface ProductSectionProps {
   images: string[];
   reverse?: boolean;
   bgDark?: boolean;
+  isFirst?: boolean;
+  isLast?: boolean;
 }
 
 const ProductBlock = ({
