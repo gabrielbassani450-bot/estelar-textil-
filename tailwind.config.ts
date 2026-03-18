@@ -66,7 +66,7 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       fontFamily: {
-        display: ["'Cormorant Garamond'", "serif"],
+        display: ["'Cinzel'", "serif"],
         body: ["'Montserrat'", "sans-serif"],
       },
       keyframes: {
