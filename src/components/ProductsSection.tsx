@@ -31,6 +31,8 @@ const ProductBlock = ({
   images,
   reverse,
   bgDark,
+  isFirst,
+  isLast,
 }: ProductSectionProps) => {
   const { ref: imgRef, isVisible: imgVisible } = useScrollReveal();
   const { ref: textRef, isVisible: textVisible } = useScrollReveal({ delay: 100 });
