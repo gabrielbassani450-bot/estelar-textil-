@@ -25,7 +25,7 @@ const Footer = React.forwardRef<HTMLElement>((_, ref) => (
         <div className="w-8 h-px bg-background/10" />
       </div>
       <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
-        <p className="text-[13px] sm:text-[13px] md:text-[14px] text-background/30 font-body">
+        <p className="text-[13px] sm:text-[13px] md:text-[15px] text-background/30 font-body">
           © {new Date().getFullYear()} Estelar Têxtil — Decorando seu lar
         </p>
         <p className="text-[13px] sm:text-[13px] md:text-[14px] text-background/30 font-body">
