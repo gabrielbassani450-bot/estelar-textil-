@@ -23,7 +23,7 @@ const HeroSection = () => (
     <div className="gradient-orb w-[400px] h-[400px] bottom-20 right-0 animate-[driftRight_20s_ease-in-out_infinite]" />
 
     {/* Content */}
-    <div className="relative z-10 text-center px-5 sm:px-8 max-w-4xl mx-auto">
+    <div className="relative z-10 text-center px-5 sm:px-8 max-w-4xl mx-auto pb-20 sm:pb-0">
       <p className="text-[12px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-foreground/50 mb-6 sm:mb-8 animate-fade-in dot-accent">
         Decorando seu lar
       </p>
