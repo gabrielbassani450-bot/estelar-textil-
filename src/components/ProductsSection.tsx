@@ -43,7 +43,7 @@ const ProductBlock = ({
           ref={imgRef}
           className={`relative flex items-center justify-center p-6 sm:p-10 md:p-16 ${
             reverse ? "md:order-2" : ""
-          } ${bgDark ? "bg-foreground/80" : "bg-secondary"} transition-all duration-700 ${
+          } ${bgDark ? "bg-warm-blush/80" : "bg-secondary"} transition-all duration-700 ${
             imgVisible ? (reverse ? "animate-slide-right" : "animate-slide-left") : "opacity-0"
           }`}
         >
