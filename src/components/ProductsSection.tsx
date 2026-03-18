@@ -39,17 +39,21 @@ const ProductBlock = ({
 
   return (
     <section className={`relative overflow-hidden ${bgDark ? "bg-warm-blush bg-texture bg-diamond-dark" : "bg-card bg-lines bg-diamond-light"}`}>
-      {/* Gradient transition overlays */}
-      <div className={`absolute top-0 left-0 right-0 h-20 sm:h-28 z-[1] pointer-events-none ${
-        bgDark 
-          ? "bg-gradient-to-b from-card to-transparent" 
-          : "bg-gradient-to-b from-warm-blush to-transparent"
-      }`} />
-      <div className={`absolute bottom-0 left-0 right-0 h-20 sm:h-28 z-[1] pointer-events-none ${
-        bgDark 
-          ? "bg-gradient-to-t from-card to-transparent" 
-          : "bg-gradient-to-t from-warm-blush to-transparent"
-      }`} />
+      {/* Gradient transition overlays between light/dark sections */}
+      {!isFirst && (
+        <div className={`absolute top-0 left-0 right-0 h-20 sm:h-28 z-[1] pointer-events-none ${
+          bgDark 
+            ? "bg-gradient-to-b from-card to-transparent" 
+            : "bg-gradient-to-b from-warm-blush to-transparent"
+        }`} />
+      )}
+      {!isLast && (
+        <div className={`absolute bottom-0 left-0 right-0 h-20 sm:h-28 z-[1] pointer-events-none ${
+          bgDark 
+            ? "bg-gradient-to-t from-card to-transparent" 
+            : "bg-gradient-to-t from-warm-blush to-transparent"
+        }`} />
+      )}
       <div
         className="mx-auto max-w-[1400px] grid md:grid-cols-2 min-h-[500px] lg:min-h-[600px]"
       >
