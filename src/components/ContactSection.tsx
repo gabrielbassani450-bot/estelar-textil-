@@ -35,7 +35,7 @@ const ContactSection = () => {
               href="https://wa.link/ghngbe"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-glow inline-flex items-center justify-center bg-foreground px-8 sm:px-10 py-4 text-[13px] sm:text-[11px] font-body font-medium uppercase tracking-editorial text-background hover:bg-foreground/85 transition-all duration-300 w-full sm:w-auto"
+              className="btn-glow inline-flex items-center justify-center bg-foreground px-8 sm:px-10 py-4 text-[13px] sm:text-[12px] md:text-[13px] font-body font-medium uppercase tracking-editorial text-background hover:bg-foreground/85 transition-all duration-300 w-full sm:w-auto"
             >
               Falar no WhatsApp
             </a>
