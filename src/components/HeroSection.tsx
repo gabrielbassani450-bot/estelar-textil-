@@ -7,10 +7,10 @@ const HeroSection = () => (
       <img
         src={heroBed}
         alt="Cama com travesseiros e manta"
-        className="w-full h-full object-cover object-[center_40%] sm:object-[center_50%] opacity-85"
+        className="w-full h-full object-cover object-[center_60%] sm:object-[center_55%] opacity-90"
         loading="eager"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-warm-cream/20 via-transparent to-warm-cream/60" />
+      <div className="absolute inset-0 bg-gradient-to-b from-warm-cream/15 via-transparent to-warm-cream/50" />
     </div>
 
     {/* Subtle geometric accents */}
