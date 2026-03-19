@@ -28,7 +28,7 @@ const ContactSection = () => {
             <h2 className="text-[2rem] sm:text-4xl md:text-5xl font-display font-light text-foreground leading-tight mb-6 sm:mb-8 title-accent">
               Fale Conosco
             </h2>
-            <p className="text-muted-foreground font-body text-[15px] sm:text-[16px] md:text-[18px] leading-relaxed mb-8 sm:mb-10">
+            <p className="text-muted-foreground font-body text-base sm:text-[16px] md:text-[18px] leading-relaxed mb-8 sm:mb-10">
               Entre em contato para conhecer nossos produtos, solicitar orçamentos personalizados ou agendar uma visita.
             </p>
             <a
