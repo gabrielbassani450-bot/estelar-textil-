@@ -29,7 +29,7 @@ const AboutSection = () => {
 
         <div
           ref={rightRef}
-          className={`space-y-5 sm:space-y-6 text-muted-foreground leading-relaxed font-body text-[15px] sm:text-[16px] md:text-[18px] transition-all duration-700 ${rightVisible ? "animate-fade-up" : "opacity-0"}`}
+          className={`space-y-5 sm:space-y-6 text-muted-foreground leading-relaxed font-body text-base sm:text-[16px] md:text-[18px] transition-all duration-700 ${rightVisible ? "animate-fade-up" : "opacity-0"}`}
         >
           <p>
             Somos uma empresa apaixonada por fibras, dedicada na busca constante da satisfação de nossos clientes. Agregamos valor aos nossos produtos por meio da qualidade, versatilidade, volume e preço competitivo.

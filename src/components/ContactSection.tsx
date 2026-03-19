@@ -73,8 +73,8 @@ const ContactSection = () => {
             </div>
             <div className="flex items-start gap-4 sm:gap-5 group hover:pl-1 transition-all duration-300">
               <Instagram className="h-5 w-5 text-foreground/40 mt-0.5 shrink-0 group-hover:text-foreground/70 transition-colors" strokeWidth={1.5} />
-              <div className="text-[15px] sm:text-[15px] md:text-[17px]">
-                <p className="font-medium text-foreground mb-1 uppercase tracking-wide-custom text-[13px] sm:text-[12px] md:text-[14px]">Instagram</p>
+              <div className="text-base sm:text-[15px] md:text-[17px]">
+                <p className="font-medium text-foreground mb-1 uppercase tracking-wide-custom text-[14px] sm:text-[12px] md:text-[14px]">Instagram</p>
                 <a
                   href="https://www.instagram.com/estelartextil/"
                   target="_blank"

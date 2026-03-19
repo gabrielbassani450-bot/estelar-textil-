@@ -103,7 +103,7 @@ const ProductBlock = ({
           </div>
 
           {/* Details */}
-          <div className={`space-y-2.5 sm:space-y-3 text-[14px] sm:text-[14px] md:text-[16px] font-body border-t pt-5 sm:pt-6 ${
+          <div className={`space-y-2.5 sm:space-y-3 text-[15px] sm:text-[14px] md:text-[16px] font-body border-t pt-5 sm:pt-6 ${
             bgDark ? "border-foreground/10" : "border-border"
           }`}>
             {details.map((d) => (
