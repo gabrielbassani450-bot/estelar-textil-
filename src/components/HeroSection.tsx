@@ -7,7 +7,7 @@ const HeroSection = () => (
       <img
         src={heroBed}
         alt="Cama com travesseiros e manta"
-        className="w-full h-full object-cover object-[center_35%] sm:object-[center_40%] opacity-90"
+        className="w-full h-full object-cover object-[center_25%] sm:object-[center_30%] opacity-90"
         loading="eager"
       />
     </div>
