@@ -91,7 +91,7 @@ const ProductBlock = ({
             {benefits.map((b) => (
               <span
                 key={b}
-                className={`px-3 sm:px-4 py-1.5 text-[12px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-wide-custom border transition-all duration-300 cursor-default ${
+                className={`px-3 sm:px-4 py-1.5 text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-wide-custom border transition-all duration-300 cursor-default ${
                   bgDark
                     ? "border-foreground/20 text-foreground/80 bg-warm-blush hover:bg-foreground hover:text-background hover:border-foreground"
                     : "border-foreground/15 text-foreground/70 bg-card hover:bg-foreground hover:text-background hover:border-foreground"
