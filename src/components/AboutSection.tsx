@@ -40,7 +40,7 @@ const AboutSection = () => {
           <p>
             Contamos com uma equipe treinada e qualificada, com anos de experiência na indústria têxtil, garantindo sempre o melhor resultado.
           </p>
-          <p className="text-foreground font-medium italic font-display text-base sm:text-lg pt-2">
+          <p className="text-foreground font-medium font-display text-base sm:text-lg pt-2">
             "Convidamos você a conhecer nossos produtos e tornar-se um de nossos clientes de sucesso."
           </p>
         </div>
