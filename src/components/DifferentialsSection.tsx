@@ -22,8 +22,8 @@ const DifferentialCard = ({ icon: Icon, title, desc, index }: { icon: typeof Shi
       <div className="mx-auto flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center border border-foreground/10 rounded-full transition-all duration-300 group-hover:border-foreground/20 group-hover:scale-105">
         <Icon className="h-5 w-5 sm:h-6 sm:w-6 text-foreground/40 group-hover:text-foreground/70 transition-colors duration-300" strokeWidth={1.2} />
       </div>
-      <h3 className="font-display text-[22px] sm:text-xl text-foreground font-light">{title}</h3>
-      <p className="text-[15px] sm:text-[14px] md:text-[16px] text-muted-foreground leading-relaxed font-body">{desc}</p>
+      <h3 className="font-display text-2xl sm:text-xl text-foreground font-light">{title}</h3>
+      <p className="text-base sm:text-[14px] md:text-[16px] text-muted-foreground leading-relaxed font-body">{desc}</p>
     </div>
   );
 };
