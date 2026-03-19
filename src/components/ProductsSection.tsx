@@ -69,7 +69,7 @@ const ProductBlock = ({
           } transition-all duration-700 ${textVisible ? "animate-fade-up" : "opacity-0"}`}
         >
           {subtitle && (
-            <p className={`text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial mb-3 sm:mb-4 ${
+            <p className={`text-[14px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial mb-3 sm:mb-4 ${
               bgDark ? "text-foreground/50" : "text-muted-foreground"
             }`}>
               {subtitle}
@@ -80,7 +80,7 @@ const ProductBlock = ({
           }`}>
             {title}
           </h3>
-          <p className={`leading-relaxed font-body text-[15px] sm:text-[15px] md:text-[17px] mb-6 sm:mb-8 mt-2 ${
+          <p className={`leading-relaxed font-body text-base sm:text-[15px] md:text-[17px] mb-6 sm:mb-8 mt-2 ${
             bgDark ? "text-foreground/70" : "text-muted-foreground"
           }`}>
             {description}
@@ -91,7 +91,7 @@ const ProductBlock = ({
             {benefits.map((b) => (
               <span
                 key={b}
-                className={`px-3 sm:px-4 py-1.5 text-[12px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-wide-custom border transition-all duration-300 cursor-default ${
+                className={`px-3 sm:px-4 py-1.5 text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-wide-custom border transition-all duration-300 cursor-default ${
                   bgDark
                     ? "border-foreground/20 text-foreground/80 bg-warm-blush hover:bg-foreground hover:text-background hover:border-foreground"
                     : "border-foreground/15 text-foreground/70 bg-card hover:bg-foreground hover:text-background hover:border-foreground"
@@ -103,7 +103,7 @@ const ProductBlock = ({
           </div>
 
           {/* Details */}
-          <div className={`space-y-2.5 sm:space-y-3 text-[14px] sm:text-[14px] md:text-[16px] font-body border-t pt-5 sm:pt-6 ${
+          <div className={`space-y-2.5 sm:space-y-3 text-[15px] sm:text-[14px] md:text-[16px] font-body border-t pt-5 sm:pt-6 ${
             bgDark ? "border-foreground/10" : "border-border"
           }`}>
             {details.map((d) => (

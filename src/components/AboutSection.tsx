@@ -19,7 +19,7 @@ const AboutSection = () => {
           ref={leftRef}
           className={`transition-all duration-700 ${leftVisible ? "animate-fade-up" : "opacity-0"}`}
         >
-          <p className="text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 sm:mb-6 dot-accent">
+          <p className="text-[14px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-muted-foreground mb-4 sm:mb-6 dot-accent">
             Quem Somos
           </p>
           <h2 className="text-[2rem] sm:text-4xl md:text-5xl lg:text-6xl font-display font-light text-foreground leading-tight title-accent">
@@ -29,7 +29,7 @@ const AboutSection = () => {
 
         <div
           ref={rightRef}
-          className={`space-y-5 sm:space-y-6 text-muted-foreground leading-relaxed font-body text-[15px] sm:text-[16px] md:text-[18px] transition-all duration-700 ${rightVisible ? "animate-fade-up" : "opacity-0"}`}
+          className={`space-y-5 sm:space-y-6 text-muted-foreground leading-relaxed font-body text-base sm:text-[16px] md:text-[18px] transition-all duration-700 ${rightVisible ? "animate-fade-up" : "opacity-0"}`}
         >
           <p>
             Somos uma empresa apaixonada por fibras, dedicada na busca constante da satisfação de nossos clientes. Agregamos valor aos nossos produtos por meio da qualidade, versatilidade, volume e preço competitivo.
