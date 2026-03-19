@@ -69,7 +69,7 @@ const ProductBlock = ({
           } transition-all duration-700 ${textVisible ? "animate-fade-up" : "opacity-0"}`}
         >
           {subtitle && (
-            <p className={`text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial mb-3 sm:mb-4 ${
+            <p className={`text-[14px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial mb-3 sm:mb-4 ${
               bgDark ? "text-foreground/50" : "text-muted-foreground"
             }`}>
               {subtitle}
