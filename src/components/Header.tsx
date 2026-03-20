@@ -54,7 +54,7 @@ const Header = () => {
         </nav>
 
         <a
-          href="https://wa.link/ghngbe"
+          href="https://wa.me/555196180861"
           target="_blank"
           rel="noopener noreferrer"
           className="btn-glow hidden lg:inline-flex items-center border border-foreground/20 px-6 py-2.5 text-[11px] font-body font-medium uppercase tracking-editorial text-foreground hover:bg-foreground hover:text-background transition-all duration-300"
