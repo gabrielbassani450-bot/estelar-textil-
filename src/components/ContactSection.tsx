@@ -32,7 +32,7 @@ const ContactSection = () => {
               Entre em contato para conhecer nossos produtos, solicitar orçamentos personalizados ou agendar uma visita.
             </p>
             <a
-              href="https://wa.link/ghngbe"
+              href="https://wa.me/555196180861"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-glow inline-flex items-center justify-center bg-foreground px-8 sm:px-10 py-4 text-[13px] sm:text-[12px] md:text-[14px] font-body font-medium uppercase tracking-editorial text-background hover:bg-foreground/85 transition-all duration-300 w-full sm:w-auto"

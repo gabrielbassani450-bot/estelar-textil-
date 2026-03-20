@@ -4,7 +4,7 @@ import { MessageCircle } from "lucide-react";
 const WhatsAppButton = React.forwardRef<HTMLAnchorElement>((_, ref) => (
   <a
     ref={ref}
-    href="https://wa.link/ghngbe"
+    href="https://wa.me/555196180861"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Falar no WhatsApp"
