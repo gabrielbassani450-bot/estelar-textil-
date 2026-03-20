@@ -98,7 +98,7 @@ const Header = () => {
             </a>
           ))}
           <a
-            href="https://wa.link/ghngbe"
+            href="https://wa.me/555196180861"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-glow inline-flex items-center justify-center bg-foreground px-6 py-4 text-[11px] font-body font-medium uppercase tracking-editorial text-background hover:bg-foreground/85 transition-all duration-300 mt-6"
