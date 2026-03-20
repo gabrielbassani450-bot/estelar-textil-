@@ -38,7 +38,7 @@ const HeroSection = () => (
           Solicitar Orçamento
         </a>
         <a
-          href="https://wa.link/ghngbe"
+          href="https://wa.me/555196180861"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center border border-foreground/20 px-8 sm:px-10 py-3.5 text-[12px] sm:text-[12px] md:text-[13px] font-body font-medium uppercase tracking-editorial text-foreground hover:bg-foreground hover:text-background transition-all duration-300"
