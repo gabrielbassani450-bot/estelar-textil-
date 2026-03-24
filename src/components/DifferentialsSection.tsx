@@ -6,7 +6,7 @@ const differentials = [
   { icon: Zap, title: "Alta Performance", desc: "Fibras de poliéster siliconada com tecnologia para máxima durabilidade." },
   { icon: Thermometer, title: "Conforto Térmico", desc: "Regulação de temperatura para todas as estações do ano." },
   { icon: Clock, title: "Durabilidade", desc: "Alta resistência ao uso contínuo, mantém o volume e a forma por mais tempo, recupera facilmente o formato original." },
-  { icon: Layers, title: "Versatilidade", desc: "Aplicações diversas: do artesanato à indústria e confecção." },
+  { icon: Layers, title: "Versatilidade", desc: "Material leve, macio e antialérgico, ideal para almofadas, travesseiros, pelúcias e estofados, garantindo volume e conforto." },
 ];
 
 const DifferentialCard = ({ icon: Icon, title, desc, index }: { icon: typeof Shield; title: string; desc: string; index: number }) => {
