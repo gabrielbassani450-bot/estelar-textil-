@@ -132,7 +132,7 @@ const products: ProductSectionProps[] = [
     benefits: ["Antialérgica", "Maciez", "Estrutura Confortável", "Fácil de Limpar", "Leve"],
     details: [
       { label: "Tamanhos", value: "45x45cm, 50x50cm e sob medida para indústria" },
-      { label: "Aplicações", value: "Apoio corporal, sofás, camas, poltronas e áreas externas" },
+      { label: "Aplicações", value: "Apoio corporal, sofás, camas, poltronas e áreas externas." },
     ],
     images: [almofada1, almofada2],
   },
@@ -147,7 +147,7 @@ const products: ProductSectionProps[] = [
       {
         label: "Aplicações",
         value:
-          "Bichos de pelúcia, patchwork, almofadas, enfeites, lembrancinhas, roupas de bebê, bonecas, tapeçaria, brinquedos, produtos para animais, decoração em geral",
+          "Bichos de pelúcia, patchwork, almofadas, enfeites, lembrancinhas, roupas de bebê, bonecas, tapeçaria, brinquedos, produtos pets, decoração em geral.",
       },
     ],
     images: [fibra500g, fibra1kg],
@@ -164,7 +164,7 @@ const products: ProductSectionProps[] = [
       { label: "Tamanho", value: "50x70cm" },
       {
         label: "Indicação",
-        value: "Apoio para cabeça e pescoço, posição neutra cervical, noites confortáveis",
+        value: "Apoio para cabeça e pescoço, posição neutra cervical, noites confortáveis.",
       },
     ],
     images: [margaridaEmbalagem, margaridaTravesseiro],
@@ -179,7 +179,7 @@ const products: ProductSectionProps[] = [
       { label: "Tamanho", value: "0,40 x 1,40m" },
       {
         label: "Finalidade",
-        value: "Dormir abraçado, suporte corporal completo, redução do estresse, qualidade do sono",
+        value: "Dormir abraçado, suporte corporal completo, redução do estresse, melhorando a qualidade do sono.",
       },
     ],
     images: [travesseiroAgarradinho],
@@ -199,7 +199,7 @@ const products: ProductSectionProps[] = [
       {
         label: "Aplicações",
         value:
-          "Patchwork, bonecas, bolsas, organizadores, jaquetas, coletes, edredons, artigos cama/mesa/banho, matelassê, pillow tops, estofados",
+          "Patchwork, bonecas, bolsas, organizadores, jaquetas, coletes, edredons, artigos cama/mesa/banho, matelassê, pillow tops, estofados.",
       },
     ],
     images: [manta, manta2],
