@@ -5,7 +5,7 @@ const differentials = [
   { icon: Shield, title: "Antialérgico", desc: "Produtos seguros para toda a família, livres de resinas e produtos químicos." },
   { icon: Zap, title: "Alta Performance", desc: "Fibras de poliéster siliconada com tecnologia para máxima durabilidade." },
   { icon: Thermometer, title: "Conforto Térmico", desc: "Regulação de temperatura para todas as estações do ano." },
-  { icon: Clock, title: "Durabilidade", desc: "Produtos que mantêm qualidade e forma após múltiplas lavagens." },
+  { icon: Clock, title: "Durabilidade", desc: "Alta resistência ao uso contínuo, mantém o volume e a forma por mais tempo" },
   { icon: Layers, title: "Versatilidade", desc: "Aplicações diversas: do artesanato à indústria e confecção." },
 ];
 
