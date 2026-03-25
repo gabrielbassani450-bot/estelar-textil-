@@ -30,7 +30,7 @@ const HeroSection = () => (
       <p className="text-base sm:text-[17px] md:text-[19px] font-body text-foreground/90 max-w-xl mx-auto leading-relaxed mb-8 sm:mb-10 animate-fade-up drop-shadow-[0_1px_2px_rgba(255,255,255,0.6)]" style={{ animationDelay: "0.15s" }}>
         Referência em fibra de poliéster siliconada. Travesseiros, enchimento para almofadas, mantas e fibra com alta performance e durabilidade.
       </p>
-      <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 mt-14 sm:mt-20 animate-fade-up" style={{ animationDelay: "0.3s" }}>
+      <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 mt-24 sm:mt-32 animate-fade-up" style={{ animationDelay: "0.3s" }}>
         <a
           href="#contato"
           className="btn-glow inline-flex items-center justify-center bg-foreground px-8 sm:px-10 py-3.5 text-[12px] sm:text-[12px] md:text-[13px] font-body font-medium uppercase tracking-editorial text-background hover:bg-foreground/85 transition-all duration-300"
