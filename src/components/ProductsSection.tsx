@@ -126,28 +126,28 @@ const ProductBlock = ({
 const products: ProductSectionProps[] = [
   {
     title: "Enchimento para Almofadas",
-    subtitle: "Produtos",
+    subtitle: "linha de Produtos",
     description:
       "Enchimento em fibra de poliéster siliconada, revestida em tecido TNT. Fácil de limpar e com excelente estrutura para almofadas confortáveis.",
     benefits: ["Antialérgica", "Maciez", "Estrutura Confortável", "Fácil de Limpar", "Leve"],
     details: [
-      { label: "Tamanhos", value: "45x45cm, 50x50cm e sob medida para indústria" },
+      { label: "Tamanhos", value: "45x45cm, 50x50cm e sob medida para indústria." },
       { label: "Aplicações", value: "Apoio corporal, sofás, camas, poltronas e áreas externas." },
     ],
     images: [almofada1, almofada2],
   },
   {
     title: "Fibra Siliconada",
-    subtitle: "Ideal para artesanato",
+    subtitle: "linha de produtos ",
     description:
       "Fibra de poliéster siliconada em embalagem plástica. Perfeita para projetos criativos e artesanais.",
     benefits: ["Maciez", "Flexível", "Maleável", "Leveza", "Volume", "Higiênica"],
     details: [
-      { label: "Tamanhos", value: "500g e 1kg" },
+      { label: "TAMANHOS", value: "500g e 1kg." },
       {
         label: "Aplicações",
         value:
-          "Bichos de pelúcia, patchwork, almofadas, enfeites, lembrancinhas, roupas de bebê, bonecas, tapeçaria, brinquedos, produtos pets, decoração em geral.",
+          "Bichos de pelúcia, patchwork, almofadas, enfeites, lembrancinhas, roupas de bebê, bonecas, tapeçaria, brinquedos, produtos pets, decoration em geral.",
       },
     ],
     images: [fibra500g, fibra1kg],
@@ -158,10 +158,10 @@ const products: ProductSectionProps[] = [
     title: "Travesseiro Margarida",
     subtitle: "Linha de travesseiros",
     description:
-      "Enchimento em fibra de poliéster siliconada e revestido em tecido poliéster. Com fibra 100% poliéster siliconizada. Ideal para apoiar a cabeça e pescoço, proporcionando uma posição neutra para cervical, melhorando o descanso, noites confortáveis e agradáveis.",
-    benefits: ["Anti-alérgico", "Macio", "Lavável", "Leve"],
+      "Enchimento em fibra de poliéster siliconada e revestido em tecido poliéster. Ideal para apoiar a cabeça e pescoço, proporcionando uma posição neutra para cervical, melhorando o descanso, noites confortáveis e agradáveis.",
+    benefits: ["Anti-alérgico", "maciez", "Lavável", "Leve"],
     details: [
-      { label: "Tamanho", value: "50x70cm" },
+      { label: "TAMANHO", value: "50x70cm." },
       {
         label: "Indicação",
         value: "Apoio para cabeça e pescoço, posição neutra cervical, noites confortáveis.",
@@ -176,7 +176,7 @@ const products: ProductSectionProps[] = [
       "Enchimento em fibra de poliéster siliconada e revestido em tecido poliéster. Ideal para dormir abraçado, garantindo suporte corporal da cabeça aos pés, proporcionando sensação de aconchego, segurança e tranquilidade. O relaxamento corporal produz sensação de conforto auxiliando na redução do estresse e na qualidade do sono.",
     benefits: ["Anti-alérgico", "Maciez", "Confortável", "Lavável", "Aconchegante"],
     details: [
-      { label: "Tamanho", value: "0,40 x 1,40m" },
+      { label: "Tamanho", value: "0,40 x 1,40m." },
       {
         label: "Finalidade",
         value: "Dormir abraçado, suporte corporal completo, redução do estresse, melhorando a qualidade do sono.",
@@ -193,9 +193,9 @@ const products: ProductSectionProps[] = [
       "A nossa Manta de Poliéster Thermobonding representa o ápice da inovação em não-tecidos. Desenvolvida através de um processo de fusão térmica de fibras, ela dispensa o uso de resinas, produtos químicos ou água, resultando em um material hipoalergênico e de alta performance. Melhora o acabamento e o caimento do tecido externo. Fácil de cortar, colar e costurar. Material limpo, não retém umidade nem odores. Excelente rendimento para uso profissional.",
     benefits: ["Maciez", "Confortável", "Leve", "Flexível", "Conforto Térmico"],
     details: [
-      { label: "Gramaturas", value: "De 80g/m² a 350g/m² (personalizável)" },
-      { label: "Largura", value: "Até 3,20 metros (personalizável)" },
-      { label: "Tipos", value: "Normal, R1 e R2" },
+      { label: "Gramaturas", value: "De 80g/m² a 350g/m² (personalizável)." },
+      { label: "Largura", value: "Até 3,20 metros (personalizável)." },
+      { label: "TIPOS", value: "Normal, R1 e R2." },
       {
         label: "Aplicações",
         value:
