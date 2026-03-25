@@ -22,7 +22,7 @@ const HeroSection = () => (
     <div className="gradient-orb w-[400px] h-[400px] bottom-20 right-0 animate-[driftRight_20s_ease-in-out_infinite]" />
 
     {/* Content */}
-    <div className="relative z-10 text-center px-6 sm:px-8 max-w-3xl mx-auto -mt-8 sm:mt-0">
+    <div className="relative z-10 text-center px-6 sm:px-8 max-w-3xl mx-auto -mt-24 sm:-mt-16">
       <h1 className="text-[2rem] sm:text-4xl md:text-5xl lg:text-6xl font-display font-light text-foreground leading-[1.12] mb-5 sm:mb-7 animate-fade-up text-balance">
         Conforto e qualidade<br className="hidden sm:block" />
         <span> em cada fibra</span>
