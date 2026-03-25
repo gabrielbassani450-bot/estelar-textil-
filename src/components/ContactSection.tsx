@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, Instagram } from "lucide-react";
+import { MapPin, Phone, Mail, Instagram, Factory } from "lucide-react";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const ContactSection = () => {
@@ -46,6 +46,16 @@ const ContactSection = () => {
             ref={rightRef}
             className={`space-y-6 sm:space-y-8 font-body transition-all duration-700 ${rightVisible ? "animate-fade-up" : "opacity-0"}`}
           >
+            <div className="flex items-start gap-4 sm:gap-5 pb-6 sm:pb-8 border-b border-border group hover:pl-1 transition-all duration-300">
+              <Factory className="h-5 w-5 text-foreground/40 mt-0.5 shrink-0 group-hover:text-foreground/70 transition-colors" strokeWidth={1.5} />
+              <div className="text-base sm:text-[15px] md:text-[17px]">
+                <p className="font-medium text-foreground mb-1 uppercase tracking-wide-custom text-[14px] sm:text-[12px] md:text-[14px]">Indústria Brasileira</p>
+                <p className="text-muted-foreground">
+                  Produção 100% nacional com qualidade,<br />
+                  tecnologia e compromisso sustentável.
+                </p>
+              </div>
+            </div>
             <div className="flex items-start gap-4 sm:gap-5 pb-6 sm:pb-8 border-b border-border group hover:pl-1 transition-all duration-300">
               <MapPin className="h-5 w-5 text-foreground/40 mt-0.5 shrink-0 group-hover:text-foreground/70 transition-colors" strokeWidth={1.5} />
               <div className="text-base sm:text-[15px] md:text-[17px]">
