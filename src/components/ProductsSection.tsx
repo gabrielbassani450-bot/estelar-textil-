@@ -147,7 +147,7 @@ const products: ProductSectionProps[] = [
       {
         label: "Aplicações",
         value:
-          "Bichos de pelúcia, patchwork, almofadas, enfeites, lembrancinhas, roupas de bebê, bonecas, tapeçaria, brinquedos, produtos pets, decoration em geral.",
+          "Bichos de pelúcia, patchwork, almofadas, enfeites, lembrancinhas, roupas de bebê, bonecas, tapeçaria, brinquedos, produtos pets, decoração em geral.",
       },
     ],
     images: [fibra500g, fibra1kg],
