@@ -159,7 +159,7 @@ const products: ProductSectionProps[] = [
     subtitle: "Linha de travesseiros",
     description:
       "Enchimento em fibra de poliéster siliconada e revestido em tecido poliéster. Ideal para apoiar a cabeça e pescoço, proporcionando uma posição neutra para cervical, melhorando o descanso, noites confortáveis e agradáveis.",
-    benefits: ["Anti-alérgico", "maciez", "Lavável", "Leve"],
+    benefits: ["Anti-alérgico", "maciez", "Confortável", "Lavável", "Leve"],
     details: [
       { label: "TAMANHO", value: "50x70cm." },
       {
