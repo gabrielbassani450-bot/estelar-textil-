@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, Instagram } from "lucide-react";
+import { MapPin, Phone, Mail, Instagram, Factory } from "lucide-react";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const ContactSection = () => {
