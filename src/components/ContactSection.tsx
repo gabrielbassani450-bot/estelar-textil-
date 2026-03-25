@@ -51,7 +51,7 @@ const ContactSection = () => {
               <div className="text-base sm:text-[15px] md:text-[17px]">
                 <p className="font-medium text-foreground mb-1 uppercase tracking-wide-custom text-[14px] sm:text-[12px] md:text-[14px]">Indústria Brasileira</p>
                 <p className="text-muted-foreground">
-                  Produção 100% nacional com qualidade,<br />
+                  Produção nacional com qualidade,<br />
                   tecnologia e compromisso sustentável.
                 </p>
               </div>
